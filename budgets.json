@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "updated": "2026-11-20",
+  "updated": "2026-11-24",
   "base": 200,
   "floor": 175,
   "ceiling": 225,
@@ -232,6 +232,34 @@
       ],
       "slots": 0,
       "note": "Takes Jesse to exactly $175, the floor. He has now spent the full $25 the constitution allows."
+    },
+    {
+      "week": 11,
+      "date": "2026-11-22",
+      "dollars": 15,
+      "to": "5",
+      "from": "12",
+      "toLabel": "andrewhwang07",
+      "fromLabel": "TheNYFootballTeam",
+      "players": [
+        {
+          "name": "Keenan Allen",
+          "from": "12",
+          "to": "5"
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "from": "5",
+          "to": "12"
+        }
+      ],
+      "faab": {
+        "amount": 10,
+        "from": "12",
+        "to": "5"
+      },
+      "slots": 0,
+      "note": "Last trade of the season. Takes Nassar to exactly $175, the floor — the second team to spend the full $25."
     }
   ]
 }

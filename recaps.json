@@ -1,6 +1,236 @@
 {
-  "updated": "2026-11-17",
+  "updated": "2026-11-24",
   "recaps": [
+    {
+      "week": 11,
+      "published": "November 24, 2026",
+      "headline": "Nassar Takes the Top Seed, and the Window Slams Shut",
+      "lede": "182.80 on Sunday, 1,740.82 for the season, and for the first time all year TheNYFootballTeam is actually in first place rather than merely scoring like it. Behind him three teams are also 8-3 and separated by nothing but points-for. And at midnight the trade window closed on the busiest deadline this league has had: ten deals, ninety-six dollars of next year's budget, twenty players, and ten of the twelve teams involved. Four managers finished pinned against a wall.",
+      "games": [
+        {
+          "winner": "TheNYFootballTeam",
+          "winnerPts": 182.8,
+          "loser": "FreeManan",
+          "loserPts": 93.2,
+          "tag": "First place, finally",
+          "blurb": "Dak Prescott 35.9, CeeDee Lamb 30.2, Chuba Hubbard 26.0 on a dollar, Emmett Johnson 24.3 off waivers. Nassar's 182.80 is the fourth-biggest score of the season and three of the other top four are also his. He is 8-3 with 1,740.82 points — 276.10 clear of the next team — a +474.62 differential, and a pace of 2,215.59 that would break David Olesh's record by nearly a hundred and seventy. Freeman and Manan fall to 4-7 and now hold the final playoff seat on points alone.",
+          "stat": "Dak Prescott 35.9 · CeeDee Lamb 30.2 · Jared Goff 20.36 (FM)"
+        },
+        {
+          "winner": "Gibbs + Perplexity",
+          "winnerPts": 129.22,
+          "loser": "Njigbas in Paris",
+          "loserPts": 121.5,
+          "tag": "The deadline pays immediately",
+          "blurb": "Doug spent $16 of next year's budget at the deadline and got his answer inside a week: Derrick Henry 19.1 and Zay Flowers 16.4, both acquired days earlier, combined for 35.5 in a 7.72-point win over the league leader. Jahmyr Gibbs added 27.8 and Patrick Mahomes 24.96. Eddie drops to 8-3 and out of sole possession of first for the first time since September, though 24.1 from Javonte Williams and 23.1 from DJ Moore kept it close to the end.",
+          "stat": "Jahmyr Gibbs 27.8 · Derrick Henry 19.1 · Javonte Williams 24.1 (NiP)"
+        },
+        {
+          "winner": "KL2 Aspire",
+          "winnerPts": 133.86,
+          "loser": "JD and Coke",
+          "loserPts": 105.44,
+          "tag": "Eight and three",
+          "blurb": "Jesse spent the maximum $25 the constitution allows getting here and it has produced a 8-3 record and the fourth seed. George Pickens went for 23.8 and Brock Purdy 22.2, with Parker Washington — the last piece he bought, for $7 and T.J. Hockenson — adding 18.3 in his first week. Serge and Vlad are 5-6 and seventh despite the fourth-most points in the league, which is the cruellest line in the standings and has been for a month.",
+          "stat": "George Pickens 23.8 · Brock Purdy 22.2 · Breece Hall 19.0 (JDC)"
+        },
+        {
+          "winner": "Mendes' Eyebrow",
+          "winnerPts": 131.5,
+          "loser": "Warren World All-Stars",
+          "loserPts": 88.42,
+          "tag": "A win at last",
+          "blurb": "Paul and Nick sold four players for the maximum $25 of 2027 budget and then went out and scored 131.50, their third-best of the season, with Antonio Williams putting up 21.2 and Chig Okonkwo 10.6 off the scrap heap. They are 3-8. David has now lost seven of eight and is 4-7 in tenth; Kyle McCord started at quarterback for 2.98, which is roughly where Warren World's season has ended up.",
+          "stat": "Antonio Williams 21.2 · Baker Mayfield 19.08 · Ladd McConkey 20.7 (WW)"
+        },
+        {
+          "winner": "Matta's Lolita Express",
+          "winnerPts": 125.72,
+          "loser": "Settlers of Cottan",
+          "loserPts": 85.56,
+          "tag": "The teardown wins anyway",
+          "blurb": "Four days after selling Justin Jefferson, Derrick Henry and Luther Burden III — $103 of roster for $25 of next year's budget — Will and Fish won by forty. Jonah Coleman, a one-dollar running back, scored 34.9, the second-biggest individual total of the week and more than Jefferson, Henry and Burden managed between them for their new teams. They are 6-5 and sixth. Rich put up 85.56, his second-worst of the year, and is 4-7.",
+          "stat": "Jonah Coleman 34.9 · Mike Evans 22.9 · Travis Kelce 25.4 (SoC)"
+        },
+        {
+          "winner": "The Bushwackers",
+          "winnerPts": 124.48,
+          "loser": "Ridley me this",
+          "loserPts": 98.28,
+          "tag": "Chase's last game",
+          "blurb": "Andrew won his eighth in nine weeks, and did it in Ja'Marr Chase's final afternoon on the roster — the $61 receiver went for 8.1 and was traded to Nassar that night for $15, $10 of FAAB and Keenan Allen. Fernando Mendoza led the way with 22.88. Peter falls to 2-9, alone at the bottom and 1,445.22 points conceded, the most in the league by forty-five.",
+          "stat": "Fernando Mendoza 22.88 · Tetairoa McMillan 19.1 · Cam Ward 22.22 (RmT)"
+        }
+      ],
+      "studs": [
+        {
+          "name": "Dak Prescott",
+          "pts": 35.9,
+          "team": "TheNYFootballTeam",
+          "note": "$36"
+        },
+        {
+          "name": "Jonah Coleman",
+          "pts": 34.9,
+          "team": "Matta's Lolita Express",
+          "note": "$1"
+        },
+        {
+          "name": "CeeDee Lamb",
+          "pts": 30.2,
+          "team": "TheNYFootballTeam",
+          "note": "$46"
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "pts": 27.8,
+          "team": "Gibbs + Perplexity",
+          "note": "K2 keeper, $41"
+        },
+        {
+          "name": "Chuba Hubbard",
+          "pts": 26.0,
+          "team": "TheNYFootballTeam",
+          "note": "$1"
+        },
+        {
+          "name": "Travis Kelce",
+          "pts": 25.4,
+          "team": "Settlers of Cottan",
+          "note": "$6, in a loss"
+        }
+      ],
+      "duds": [
+        {
+          "name": "Buccaneers D/ST",
+          "pts": 0.0,
+          "team": "Njigbas in Paris"
+        },
+        {
+          "name": "Rachaad White",
+          "pts": 0.0,
+          "team": "Ridley me this"
+        },
+        {
+          "name": "Vikings D/ST",
+          "pts": 0.0,
+          "team": "Settlers of Cottan",
+          "note": "$1"
+        },
+        {
+          "name": "Michael Mayer",
+          "pts": 1.4,
+          "team": "The Bushwackers",
+          "note": "won anyway"
+        },
+        {
+          "name": "Jordyn Tyson",
+          "pts": 2.0,
+          "team": "Matta's Lolita Express",
+          "note": "$4, won anyway"
+        },
+        {
+          "name": "Kyle McCord",
+          "pts": 2.98,
+          "team": "Warren World All-Stars"
+        }
+      ],
+      "notes": [
+        "TheNYFootballTeam is the top seed for the first time this season, at 1,740.82 points — 276.10 clear of second place with a +474.62 differential. The pace of 2,215.59 would clear David Olesh's record of 2,046.18 by 169.41.",
+        "Four teams are 8-3 and separated by nothing but points-for: Nassar, Eddie, Andrew and Jesse.",
+        "Will and Fish sold $103 of roster at the deadline and won by forty, with a one-dollar Jonah Coleman outscoring Justin Jefferson, Derrick Henry and Luther Burden III combined.",
+        "Doug's two deadline acquisitions, Derrick Henry and Zay Flowers, produced 35.5 between them in a 7.72-point win over the league leader.",
+        "Ten trades involved ninety-six dollars of 2027 draft budget, twenty dollars of FAAB, twenty players and ten of the twelve teams. Four managers finished against a wall.",
+        "Only Rich and Freeman and Manan made no trade at all. Both are 4-7."
+      ],
+      "market": {
+        "title": "The Deadline in Review",
+        "deadline": "Window closed · final tally",
+        "intro": "Ten deals, $96 of 2027 draft budget, $20 of FAAB and twenty players, across ten of the twelve teams — comfortably the busiest deadline this league has run since draft-dollar trading was written into the constitution. The money ran in one clear direction: sending dollars buys, receiving them sells, and the $175–$225 band caught four managers at the edge. Paul and Nick and Will and Fish each sold the maximum $25; Jesse and Nassar each spent the maximum $25. Nobody ended up outside the band, which is the first thing the Commissioner checks.",
+        "labels": {
+          "mkt-buy": "Spent 2027 budget to win now",
+          "mkt-sell": "Cashed players in for 2027",
+          "mkt-hold": "Never made a call"
+        },
+        "buyers": [
+          {
+            "team": "KL2 Aspire",
+            "record": "$175 · spent the max $25",
+            "note": "Three deals and every dollar he had: Jonathan Taylor, Puka Nacua, then Parker Washington for $7 and T.J. Hockenson. Jesse finished at exactly the floor and is 8-3 and fourth. No manager committed harder to this season."
+          },
+          {
+            "team": "TheNYFootballTeam",
+            "record": "$175 · spent the max $25",
+            "note": "Took Jameson Williams for $10 in Week 10, then closed the window by sending $15, $10 of FAAB and Keenan Allen to Andrew for Ja'Marr Chase. Nassar is at the floor, top seed, and both keeper slots are still open from a draft where he kept nobody. Chase enters 2027 as a K1 at $66."
+          },
+          {
+            "team": "Gibbs + Perplexity",
+            "record": "$184 · spent $16",
+            "note": "The busiest buyer of deadline week: $10 for Derrick Henry and Luther Burden III out of the Will and Fish teardown, then $6 and Ladd McConkey to Dave for Zay Flowers. Both new pieces delivered immediately in a win over the league leader."
+          },
+          {
+            "team": "JD and Coke",
+            "record": "$185 · spent $15",
+            "note": "One move, the biggest cash price of the season: $15 for Justin Jefferson. Serge and Vlad are 5-6 with the fourth-most points in the league, which means the move was right and the schedule has been wrong."
+          },
+          {
+            "team": "Njigbas in Paris",
+            "record": "$190 · spent $10",
+            "note": "Quietest contender at the deadline. Eddie spent $10 on Jayden Daniels in Week 10 and never came back to the table. He is 8-3 and second, and Sunday was the first time since September he has not been alone in first."
+          }
+        ],
+        "sellers": [
+          {
+            "team": "Mendes' Eyebrow",
+            "record": "$225 · sold the max $25",
+            "note": "Four players out across three deals — Jameson Williams, Jayden Daniels, Garrett Wilson and Colston Loveland — for the maximum $25 of 2027 budget. Paul and Nick hit the ceiling with a week still to run and could not have sold again if they had wanted to."
+          },
+          {
+            "team": "Matta's Lolita Express",
+            "record": "$225 · sold the max $25",
+            "note": "The teardown nobody saw coming: Justin Jefferson, Derrick Henry and Luther Burden III in a single afternoon, $103 of roster for $25, from a team inside the playoff bracket. Then they won by forty with a one-dollar running back. Will and Fish are 6-5 and sixth, and the jury is still out."
+          },
+          {
+            "team": "Warren World All-Stars",
+            "record": "$216 · sold $16",
+            "note": "Two deals, both of them expensive names leaving: Puka Nacua for $10 and Chris Godwin, then Zay Flowers for $6 and Ladd McConkey. David is 4-7 and tenth, having lost seven of eight."
+          },
+          {
+            "team": "Ridley me this",
+            "record": "$215 · sold $15",
+            "note": "The quietest sensible season on the board. Peter took $8 and C.J. Stroud for Jonathan Taylor, then $7 and T.J. Hockenson for Parker Washington. He is 2-9 and holds the draft party ticket, but he goes into 2027 with $215 and some depth."
+          },
+          {
+            "team": "The Bushwackers",
+            "record": "$210 · net seller by $10",
+            "note": "The only manager who did both. Andrew spent $5 buying Garrett Wilson and Colston Loveland in Week 11, then sold Ja'Marr Chase to Nassar for $15 and Keenan Allen on deadline night. He is 8-3 and third, and has won eight of nine."
+          }
+        ],
+        "fence": [
+          {
+            "team": "Settlers of Cottan",
+            "record": "$200 · untouched",
+            "note": "Rich made no trade at all. The defending champion is 4-7 and ninth with the cheapest cupboard of keeper rights in the league still entirely intact — which may yet prove the smartest position of anyone."
+          },
+          {
+            "team": "FreeManan",
+            "record": "$200 · untouched",
+            "note": "The other team that never picked up the phone. Freeman and Manan are 4-7 and holding the eighth and final seat on points-for, with the full $25 of flexibility going into next year's draft."
+          }
+        ],
+        "rulesTitle": "What happens now",
+        "rules": [
+          "The trade window is closed. Rosters are what they are for the Tamiki Cup run — waivers and free agency continue, but no more player or draft-dollar trades until the offseason.",
+          "The keeper prices on the roster page are now the ones that matter. Each badge shows the tier a player would be entering in 2027 and what he would cost: this year's value plus +$5, +$10, +$20 or +$40 depending on how many times he has been kept.",
+          "You may still keep only a maximum of two players off your final roster, and no team may hold more than two keepers entering the draft — unrestricted, restricted, or any mix. Everything else re-enters the auction, so a third keeper-worthy player is about to become somebody else's problem.",
+          "Zay Flowers set the precedent as the only keeper to change hands this season. The Commissioner's ruling: the keeper chain follows the player, so he enters 2027 as a K2 at $26 on Doug's roster rather than a fresh K1.",
+          "Every team carries its 2027 budget into the offseason, and all twelve finished inside the $175–$225 band. Two managers are at $225 and two at $175.",
+          "Three regular-season games left. The top eight make the Tamiki Cup, the bottom four go to the Will McKay Toilet Bowl, and the worst regular-season record hosts the draft party."
+        ],
+        "rulesSource": "Full text on the Constitution tab, under In-Season Rules and Off-Season & Keepers."
+      },
+      "closing": "Three games to go. Four teams are 8-3 and the order between them is decided entirely by points-for, which favours Nassar by a margin that is becoming difficult to describe politely. Doug has the second-most points in the league and is fifth. Serge and Vlad have the fourth-most and are seventh. The last playoff seat belongs to a 4-7 team that never made a trade, and the worst record — and the draft party that comes with it — now belongs to Peter unless something changes quickly."
+    },
     {
       "week": 10,
       "published": "November 17, 2026",
@@ -229,67 +459,7 @@
         ],
         "rulesSource": "Full text on the Constitution tab, under In-Season Rules and Off-Season & Keepers."
       },
-      "closing": "Four regular-season games left and one week to trade. Eddie is a game clear, Nassar is scoring like nobody in the history of this league and sitting second, Andrew has won seven straight from an 0-3 start, and the last playoff seat belongs to a 4-6 team with the seventh-most points. After Sunday the window shuts and everybody lives with the roster they have. The worst regular-season record hosts the draft party, and that is down to two teams at 2-8 separated by 61 points of scoring.",
-      "primer": {
-        "title": "Trade Deadline Primer",
-        "kicker": "Deadline week · window shuts after Week 11",
-        "intro": "Nine deals, eighty-one dollars of next year's budget and eighteen players have changed hands, and ten of the twelve teams have been involved. One thing worth saying plainly, because it is the whole economics of this league: sending draft dollars is BUYING — you pay out of next year's budget to get a player now — and receiving them is SELLING. A team under $200 has been buying, a team over $200 has been selling, and the $175–$225 band is the hard wall on both. Three teams have now reached a wall: Paul and Nick and Will and Fish have each sold the maximum $25, and Jesse has spent the maximum $25. Four more are within ten dollars of joining them. Everything below is computed from the Commissioner's ledger.",
-        "stillBuying": [
-          {
-            "team": "8",
-            "note": "The only team left completely untouched with a reason to act. Freeman and Manan hold the eighth and final seat at 4-6 and have the full $25 of spend available — more than any other team still in the bracket."
-          },
-          {
-            "team": "5",
-            "note": "Seven straight wins and $5 already spent on Garrett Wilson and Colston Loveland. Andrew has $20 left, though both keeper slots are committed, so anything more is a rental."
-          },
-          {
-            "team": "7",
-            "note": "Best record in the league. Eddie spent $10 on Jayden Daniels and has $15 left — enough for one more move before the window shuts."
-          },
-          {
-            "team": "12",
-            "note": "Scoring like nobody in league history and still only second. Nassar has $15 left and both keeper slots open from a draft where he kept nobody."
-          },
-          {
-            "team": "6",
-            "note": "The busiest buyer of deadline week: $10 for Derrick Henry and Luther Burden III out of the Will and Fish teardown, then $6 and Ladd McConkey to Dave for Zay Flowers. Doug has spent $16 and has $9 left — one more small move, and he has the second-most points in the league to justify it."
-          }
-        ],
-        "stillSelling": [
-          {
-            "team": "3",
-            "note": "Ninth, outside the bracket, and the last untouched seller on the board. Rich can take in a full $25 and still holds the cheapest cupboard of keeper rights in the league."
-          },
-          {
-            "team": "4",
-            "note": "2-8 with the most points against in the league, and quietly the busiest seller nobody is talking about: $8 and C.J. Stroud for Jonathan Taylor, then $7 and T.J. Hockenson for Parker Washington. Peter is at $215 with $10 of selling room left."
-          },
-          {
-            "team": "2",
-            "note": "Tenth at 4-6 and the most active seller on the board after Will and Fish. David sold Puka Nacua for $10 and Chris Godwin, then Zay Flowers for $6 and Ladd McConkey. At $216 he has $9 of selling room left before he joins the sold-out club."
-          }
-        ],
-        "doneDealing": [
-          {
-            "team": "11",
-            "note": "The story of deadline week. Will and Fish sold Justin Jefferson ($47) to Serge and Vlad for $15, then Derrick Henry ($36) and Luther Burden III ($20) to Doug for $10 — $103 of roster out the door for $25 of next year's budget, from a team sitting SEVENTH and inside the playoff bracket at 5-5. They are now at exactly $225 and cannot sell another player for dollars."
-          },
-          {
-            "team": "1",
-            "note": "At exactly $225 after selling Jameson Williams, Jayden Daniels, Garrett Wilson and Colston Loveland across three deals. Paul and Nick are sold out. They are 2-8, so the $50 of spend they still hold is theoretical."
-          },
-          {
-            "team": "9",
-            "note": "Finished, in the most literal sense. Jesse has spent the full $25 the constitution allows — $18 for Jonathan Taylor and Puka Nacua, then $7 and T.J. Hockenson for Parker Washington — and sits at exactly $175, the floor. He cannot buy another player for draft dollars at any price. The most aggressive buyer in the league, now out of money, with a 7-3 record to show for it."
-          },
-          {
-            "team": "10",
-            "note": "Paid $15 for Justin Jefferson, the single biggest cash price of the season. Serge and Vlad have $10 left and sit sixth at 5-5."
-          }
-        ],
-        "closing": "The deadline falls at the end of Week 11, which is this Sunday. Zay Flowers was the first actual keeper to change hands all season, and the Commissioner's ruling is that the keeper chain follows the player — he was kept once by Dave, so he enters the 2027 draft as a K2 at $26 on Doug's roster, not a fresh K1. Three teams have now spent or sold the full $25 the constitution allows. After Sunday the rosters lock for the Tamiki Cup run, the keeper prices on the roster page become the ones that actually matter, and anybody holding a third keeper-worthy player watches him go back into the auction."
-      }
+      "closing": "Four regular-season games left and one week to trade. Eddie is a game clear, Nassar is scoring like nobody in the history of this league and sitting second, Andrew has won seven straight from an 0-3 start, and the last playoff seat belongs to a 4-6 team with the seventh-most points. After Sunday the window shuts and everybody lives with the roster they have. The worst regular-season record hosts the draft party, and that is down to two teams at 2-8 separated by 61 points of scoring."
     },
     {
       "week": 9,
