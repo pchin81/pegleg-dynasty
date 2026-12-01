@@ -1,6 +1,150 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-01",
   "recaps": [
+    {
+      "week": 12,
+      "published": "December 1, 2026",
+      "headline": "Gibbs Goes for Forty-Eight, and the Team in Eleventh Scores 189.76",
+      "lede": "Two of the three biggest numbers of the week came from teams with nothing much left to play for, and the best individual score of the season came from a man whose two sixty-dollar quarterbacks managed ten points between them. Peter, 2-9 and already holding the draft party ticket, put up 189.76 — the third-highest total anyone has posted all year. Nassar stayed top at 9-3. Two games remain and the eighth seat is still open.",
+      "games": [
+        {
+          "winner": "Ridley me this",
+          "winnerPts": 189.76,
+          "loser": "Warren World All-Stars",
+          "loserPts": 125.88,
+          "tag": "Highest score of the week",
+          "blurb": "Nobody saw this coming from a 2-9 team. DeVonta Smith went for 43.0, Blake Corum 28.5 on a dollar, Rome Odunze 26.7, and both quarterbacks cleared 24 — C.J. Stroud 24.54 and Cam Ward 24.42, the first of them a deadline pickup from Jesse. T.J. Hockenson, the other piece of that deal, added 18.3. It is the third-biggest score of the season and it moves Peter to 3-9, which tells you everything about his year: ninth in the league for points scored, eleventh in the standings. David's 125.88 was respectable and nowhere near enough; Joe Milton put up 30.74 off the waiver wire for a team that is 4-8.",
+          "stat": "DeVonta Smith 43.0 · Blake Corum 28.5 · Joe Milton 30.74 (WW)"
+        },
+        {
+          "winner": "KL2 Aspire",
+          "winnerPts": 172.06,
+          "loser": "Settlers of Cottan",
+          "loserPts": 88.72,
+          "tag": "Nine and three",
+          "blurb": "Jonathan Taylor, the first player Jesse bought at the deadline, went for 32.9, and the Steelers defense he picked up off waivers added 29.0. KL2 is 9-3 and level at the top on record. Rich managed 88.72 with a $49 Saquon Barkley contributing 0.7 and his best score coming from the Vikings defense at 21.0 — the defending champion is 4-8, ninth, and now needs help he is unlikely to get.",
+          "stat": "Jonathan Taylor 32.9 · Steelers D/ST 29.0 · Vikings D/ST 21.0 (SoC)"
+        },
+        {
+          "winner": "TheNYFootballTeam",
+          "winnerPts": 157.18,
+          "loser": "Njigbas in Paris",
+          "loserPts": 120.82,
+          "tag": "Still first",
+          "blurb": "Chuba Hubbard scored 44.0 — on a one-dollar contract, which at this point is simply how Nassar's season works — and Dak Prescott added 25.54. He is 9-3 with 1,897.99 points, 284.97 clear of second place and a +510.97 differential, on a pace of 2,214.32 that would break David Olesh's record by 168.14. The one blemish: Ja'Marr Chase, bought at the deadline for $15, $10 of FAAB and Keenan Allen, scored 2.5. Eddie got 33.3 from Javonte Williams and 29.2 from D'Andre Swift and fell to 8-4 and third.",
+          "stat": "Chuba Hubbard 44.0 · Dak Prescott 25.54 · Javonte Williams 33.3 (NiP)"
+        },
+        {
+          "winner": "Gibbs + Perplexity",
+          "winnerPts": 148.3,
+          "loser": "The Bushwackers",
+          "loserPts": 99.06,
+          "tag": "Forty-eight point two",
+          "blurb": "Jahmyr Gibbs posted 48.20, the biggest individual score anyone has managed this season, past Christian McCaffrey's 46.3 from Week 10. Zay Flowers, acquired at the deadline, added 22.0. The remarkable part is the rest of the lineup: Josh Allen at $61 and Patrick Mahomes at $26 combined for 10.70, and Doug won by forty-nine anyway. He is 7-5 and fifth with the second-most points in the league. Andrew's run ends at eight wins in ten; Colston Loveland scored minus 0.5 and the Bears defense minus 2.0, and the Bushwackers are 8-4.",
+          "stat": "Jahmyr Gibbs 48.2 · Zay Flowers 22.0 · Bucky Irving 29.7 (TB)"
+        },
+        {
+          "winner": "FreeManan",
+          "winnerPts": 137.34,
+          "loser": "Matta's Lolita Express",
+          "loserPts": 104.32,
+          "tag": "Holding the last seat",
+          "blurb": "No single big score — Bijan Robinson's 26.3 was the best of it — but eight of nine starters cleared 13 and Freeman and Manan did not need more than that. They are 5-7 and still holding the eighth and final playoff seat, with the seventh-most points in the league. Will and Fish could not find anyone above 17.4; a month after selling Justin Jefferson, Derrick Henry and Luther Burden III they are 6-6 and sixth, and the two games left will decide whether the teardown was clever or simply early.",
+          "stat": "Bijan Robinson 26.3 · Ollie Gordon II 18.3 · Deshaun Watson 17.4 (MLE)"
+        },
+        {
+          "winner": "JD and Coke",
+          "winnerPts": 135.74,
+          "loser": "Mendes' Eyebrow",
+          "loserPts": 117.74,
+          "tag": "Forty-two from a dollar, and a loss",
+          "blurb": "Rhamondre Stevenson scored 42.0 on a one-dollar contract and Paul and Nick lost by eighteen, which is a fair summary of their last three months. They are 3-9 with the fewest points in the league. Serge and Vlad were balanced rather than spectacular — Caleb Williams 25.3, Chris Olave 19.9, Christian McCaffrey 19.1, and 15.4 from Justin Jefferson, the $15 deadline buy — and move to 6-6 and sixth.",
+          "stat": "Caleb Williams 25.3 · Chris Olave 19.9 · Rhamondre Stevenson 42.0 (ME)"
+        }
+      ],
+      "studs": [
+        {
+          "name": "Jahmyr Gibbs",
+          "pts": 48.2,
+          "team": "Gibbs + Perplexity",
+          "note": "K2 keeper, $41 — season best"
+        },
+        {
+          "name": "Chuba Hubbard",
+          "pts": 44.0,
+          "team": "TheNYFootballTeam",
+          "note": "$1"
+        },
+        {
+          "name": "DeVonta Smith",
+          "pts": 43.0,
+          "team": "Ridley me this",
+          "note": "$27"
+        },
+        {
+          "name": "Rhamondre Stevenson",
+          "pts": 42.0,
+          "team": "Mendes' Eyebrow",
+          "note": "$1, in a loss"
+        },
+        {
+          "name": "Javonte Williams",
+          "pts": 33.3,
+          "team": "Njigbas in Paris",
+          "note": "$28, in a loss"
+        },
+        {
+          "name": "Jonathan Taylor",
+          "pts": 32.9,
+          "team": "KL2 Aspire",
+          "note": "deadline acquisition"
+        }
+      ],
+      "duds": [
+        {
+          "name": "Buccaneers D/ST",
+          "pts": -3.0,
+          "team": "Njigbas in Paris"
+        },
+        {
+          "name": "Bears D/ST",
+          "pts": -2.0,
+          "team": "The Bushwackers"
+        },
+        {
+          "name": "Colston Loveland",
+          "pts": -0.5,
+          "team": "The Bushwackers"
+        },
+        {
+          "name": "Saquon Barkley",
+          "pts": 0.7,
+          "team": "Settlers of Cottan",
+          "note": "$49"
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "pts": 2.5,
+          "team": "TheNYFootballTeam",
+          "note": "$15 deadline buy, won anyway"
+        },
+        {
+          "name": "Josh Allen",
+          "pts": 3.54,
+          "team": "Gibbs + Perplexity",
+          "note": "$61, won by 49 anyway"
+        }
+      ],
+      "notes": [
+        "Jahmyr Gibbs scored 48.20, the biggest individual total anyone has posted this season, past Christian McCaffrey's 46.3 in Week 10.",
+        "Ridley me this put up 189.76 — the third-highest score of the year — at 3-9. Peter is ninth in the league for points scored and eleventh in the standings.",
+        "TheNYFootballTeam is at 1,897.99 points, 284.97 clear of second, with a +510.97 differential. The pace of 2,214.32 would beat David Olesh's record of 2,046.18 by 168.14.",
+        "Doug won by forty-nine in a week where his $61 Josh Allen and $26 Patrick Mahomes combined for 10.70 points.",
+        "Ja'Marr Chase, bought for $15, $10 of FAAB and Keenan Allen on deadline night, scored 2.5 in his first full week for Nassar.",
+        "Two games left. FreeManan holds the eighth seat at 5-7; Settlers of Cottan and Warren World All-Stars are one game back at 4-8. Mendes' Eyebrow and Ridley me this are both 3-9, and the worst record of the two hosts the draft party."
+      ],
+      "closing": "Two weeks of regular season remain. Nassar and Jesse are 9-3 and will almost certainly take the top two seeds and the first picks of the bracket; Eddie and Andrew are 8-4 behind them. The live question is the eighth seat, where a 5-7 FreeManan side that never made a trade all year is holding off two teams at 4-8. At the other end, Paul and Nick and Peter are both 3-9 and separated by 99.74 points of scoring, with the draft party going to whoever finishes worse."
+    },
     {
       "week": 11,
       "published": "November 24, 2026",
