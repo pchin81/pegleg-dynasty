@@ -1,6 +1,250 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "recaps": [
+    {
+      "week": 13,
+      "published": "December 8, 2026",
+      "headline": "Nassar Is 16.72 Points From the Record, and the Man Who Holds It Is 4-9",
+      "lede": "One game left. TheNYFootballTeam sits on 2,029.46 points, which is 16.72 short of the 2,046.18 David Olesh put up in 2022 — the most anyone has scored in a Pegleg season. Nassar has not scored under 114 in a single week all year, so the record is a formality rather than a question, and the cruel part is that David is 4-9 and currently the likeliest man in the league to lose the Toilet Bowl. Elsewhere Freeman and Manan posted 69.02, the lowest score any team has managed in 2026, and are still better than four-to-one favourites to make the playoffs. Week 14 is Nassar against Jesse, 10-3 against 10-3, for the first seed.",
+      "games": [
+        {
+          "winner": "JD and Coke",
+          "winnerPts": 162.84,
+          "loser": "Ridley me this",
+          "loserPts": 150.42,
+          "tag": "Highest score of the week",
+          "blurb": "Justin Jefferson scored 40.90 and settled the argument about the deadline. Serge and Vlad gave up $15 of next year's draft to get him out of Will and Fish's lineup, and this was their best week of the season — 162.84, with Christian McCaffrey adding 24.8, Drake London 22.8 and both quarterbacks past 21. Peter's 150.42 would have beaten nine of the other eleven teams and it beat nobody; Rome Odunze went for 29.9 on a $13 keeper and Cam Ward 26.1, and Ridley me this is 3-10 with the second-highest scoring week of the round. Two weeks running now he has put up a number that deserved a win.",
+          "stat": "Justin Jefferson 40.9 · Christian McCaffrey 24.8 · Rome Odunze 29.9 (RmT)"
+        },
+        {
+          "winner": "KL2 Aspire",
+          "winnerPts": 152.22,
+          "loser": "FreeManan",
+          "loserPts": 69.02,
+          "tag": "Lowest score of the season",
+          "blurb": "Jesse is 10-3 and did it with a $15 Carnell Tate going for 30.7 and Brock Purdy 29.32, which is the sort of week where the cheap half of the roster carries the expensive half. The other side of it is the worst performance anyone has produced this year: 69.02, under the 70.86 Jesse himself scored in Week 8. A $60 Bijan Robinson managed 15.2, a $33 Nico Collins 4.5, a $13 Kyren Williams 2.5, and Sam Roush took a zero. Freeman and Manan drop to 5-8 and will have to settle the eighth seat the hard way.",
+          "stat": "Carnell Tate 30.7 · Brock Purdy 29.32 · Bijan Robinson 15.2 (FM, $60)"
+        },
+        {
+          "winner": "TheNYFootballTeam",
+          "winnerPts": 131.46,
+          "loser": "Matta's Lolita Express",
+          "loserPts": 88.76,
+          "tag": "16.72 from the record",
+          "blurb": "Ja'Marr Chase led the team with 29.2, which is the first time the $15, $10-of-FAAB-and-Keenan-Allen deadline deal has looked like the obvious move it was always going to be. CeeDee Lamb added 20.9 and Isaiah Likely 18.7 off a $4 contract. Nassar is 10-3 on 2,029.46 points — 305.76 clear of the next-highest scorer and 16.72 from the all-time single-season mark. Will and Fish went the other way: 88.76 is their worst week of the year, with a $23 Malik Nabers scoring 4.7, and they are 6-7 and still 97% to play in January.",
+          "stat": "Ja'Marr Chase 29.2 · CeeDee Lamb 20.9 · Malik Nabers 4.7 (MLE, $23)"
+        },
+        {
+          "winner": "Settlers of Cottan",
+          "winnerPts": 128.72,
+          "loser": "Mendes' Eyebrow",
+          "loserPts": 105.48,
+          "tag": "Both ends at once",
+          "blurb": "The defending champion keeps himself alive. Saquon Barkley 23.8, Jordan Love 23.76, Shedeur Sanders 21.86 and Tyler Allgeier 21.8 — four starters over twenty and no single enormous score. Rich is 5-8 and is the only manager in the league with a real stake in both brackets: roughly one chance in five of making the playoffs and about one in six of losing the Toilet Bowl. Paul and Nick fall to 3-10; Baker Mayfield's 19.36 was the best of it and the draft party is now four-fifths theirs.",
+          "stat": "Saquon Barkley 23.8 · Jordan Love 23.76 · Baker Mayfield 19.36 (ME)"
+        },
+        {
+          "winner": "The Bushwackers",
+          "winnerPts": 127.16,
+          "loser": "Njigbas in Paris",
+          "loserPts": 75.56,
+          "tag": "A zero at quarterback, and a win",
+          "blurb": "Andrew started Michael Penix Jr., got nothing at all from him, and won by fifty-one. Tetairoa McMillan went 22.4, Kedon Slovis 21.36, Bucky Irving 20.8 and AJ Barner 16.6 — eight starters doing the work of nine. The Bushwackers are 9-4 and third. Eddie's 75.56 is his season low by a distance and the fourth-worst week anybody has had all year: Jayden Daniels 0.4, D'Andre Swift 3.5 on $8, a $16 Jaxon Smith-Njigba 5.2. Njigbas in Paris is 8-5 and locked in regardless, which is the only mercy on offer.",
+          "stat": "Tetairoa McMillan 22.4 · Kedon Slovis 21.36 · Jayden Daniels 0.4 (NiP)"
+        },
+        {
+          "winner": "Gibbs + Perplexity",
+          "winnerPts": 110.68,
+          "loser": "Warren World All-Stars",
+          "loserPts": 97.28,
+          "tag": "The record holder goes to 4-9",
+          "blurb": "A quiet win that matters a lot. Jahmyr Gibbs went 23.5 and Josh Allen finally earned a slice of his $61 with 21.68; Doug is 8-5 and fourth, and the simulation gives him a better title chance than Andrew a game above him. David got 26.5 from Zach Charbonnet and 20.3 from Christian Watson and lost anyway. He is 4-9, tenth, and the man whose 2,046.18 from 2022 is about to be taken off him by the team sitting on 2,029.46 — while he spends the rest of the season trying not to finish last in the Toilet Bowl.",
+          "stat": "Jahmyr Gibbs 23.5 · Josh Allen 21.68 · Zach Charbonnet 26.5 (WW)"
+        }
+      ],
+      "studs": [
+        {
+          "name": "Justin Jefferson",
+          "pts": 40.9,
+          "team": "JD and Coke",
+          "note": "$15 deadline buy"
+        },
+        {
+          "name": "Carnell Tate",
+          "pts": 30.7,
+          "team": "KL2 Aspire",
+          "note": "$15"
+        },
+        {
+          "name": "Rome Odunze",
+          "pts": 29.9,
+          "team": "Ridley me this",
+          "note": "K1 keeper, $13, in a loss"
+        },
+        {
+          "name": "Brock Purdy",
+          "pts": 29.32,
+          "team": "KL2 Aspire",
+          "note": "$27"
+        },
+        {
+          "name": "Ja'Marr Chase",
+          "pts": 29.2,
+          "team": "TheNYFootballTeam",
+          "note": "$15 deadline buy"
+        },
+        {
+          "name": "Zach Charbonnet",
+          "pts": 26.5,
+          "team": "Warren World All-Stars",
+          "note": "in a loss"
+        }
+      ],
+      "duds": [
+        {
+          "name": "Michael Penix Jr.",
+          "pts": 0.0,
+          "team": "The Bushwackers",
+          "note": "won by 51 anyway"
+        },
+        {
+          "name": "Sam Roush",
+          "pts": 0.0,
+          "team": "FreeManan"
+        },
+        {
+          "name": "Jayden Daniels",
+          "pts": 0.4,
+          "team": "Njigbas in Paris"
+        },
+        {
+          "name": "Chris Olave",
+          "pts": 1.9,
+          "team": "JD and Coke",
+          "note": "K1 keeper, $8, in the week's best score"
+        },
+        {
+          "name": "Kyren Williams",
+          "pts": 2.5,
+          "team": "FreeManan",
+          "note": "$13"
+        },
+        {
+          "name": "Malik Nabers",
+          "pts": 4.7,
+          "team": "Matta's Lolita Express",
+          "note": "$23"
+        }
+      ],
+      "notes": [
+        "TheNYFootballTeam is on 2,029.46 points and needs 16.72 in Week 14 to pass David Olesh's 2,046.18 from 2022, the most anyone has scored in a Pegleg season. Nassar's lowest week this year is 114.16.",
+        "FreeManan's 69.02 is the lowest score any team has posted in 2026, under the 70.86 KL2 Aspire managed in Week 8. They are still 84.0% to reach the playoffs.",
+        "Week 14 is TheNYFootballTeam at KL2 Aspire — 10-3 against 10-3, 2,029.46 points against 1,715.68 — for the first seed and the first pick of the bracket.",
+        "Serge and Vlad's 162.84 was their best week of the year and leaves them 7-6 with a 12.2% title chance: better than Doug at 8-5 and better than Andrew at 9-4, because JD and Coke scores like a top-two team and has the schedule to show for it.",
+        "Rich is the only manager with a live claim at both ends of the league — 19.0% to make the playoffs, 16.8% to lose the Toilet Bowl.",
+        "Three teams can still host the draft party: Paul and Nick at 79.5%, Peter at 16.0%, David at 4.5%."
+      ],
+      "odds": {
+        "kicker": "Simulated 100,000 times",
+        "title": "Where This Ends Up",
+        "intro": "With one regular-season game left there is not much mystery about the top of the bracket and rather a lot about the bottom of it. These are the odds out of 100,000 simulated finishes to the season — the Week 14 game, the Tamiki Cup and the Toilet Bowl, played all the way out. Six teams are already mathematically in; three can still host the draft party; and four of them carry almost all of the risk of losing the last game of the Toilet Bowl.",
+        "rows": [
+          {
+            "roster": "12",
+            "rec": "10-3",
+            "champ": 46.4,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "9",
+            "rec": "10-3",
+            "champ": 14.5,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "10",
+            "rec": "7-6",
+            "champ": 12.2,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "6",
+            "rec": "8-5",
+            "champ": 10.2,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "7",
+            "rec": "8-5",
+            "champ": 6.9,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "5",
+            "rec": "9-4",
+            "champ": 5.1,
+            "party": 0.0,
+            "toilet": 0.0
+          },
+          {
+            "roster": "8",
+            "rec": "5-8",
+            "champ": 2.8,
+            "party": 0.0,
+            "toilet": 2.5
+          },
+          {
+            "roster": "11",
+            "rec": "6-7",
+            "champ": 1.7,
+            "party": 0.0,
+            "toilet": 0.4
+          },
+          {
+            "roster": "3",
+            "rec": "5-8",
+            "champ": 0.3,
+            "party": 0.0,
+            "toilet": 16.8
+          },
+          {
+            "roster": "1",
+            "rec": "3-10",
+            "champ": 0.0,
+            "party": 79.5,
+            "toilet": 32.1
+          },
+          {
+            "roster": "2",
+            "rec": "4-9",
+            "champ": 0.0,
+            "party": 4.5,
+            "toilet": 30.1
+          },
+          {
+            "roster": "4",
+            "rec": "3-10",
+            "champ": 0.0,
+            "party": 16.0,
+            "toilet": 18.1
+          }
+        ],
+        "methodTitle": "How these were worked out",
+        "method": [
+          "Every team's Week 14 and playoff scores are drawn at random from that team's own thirteen weekly scores this season, with replacement. It keeps each roster's real average and its real week-to-week swing without pretending any of it is a neat bell curve.",
+          "Seeding follows the constitution: wins first, total points as the tiebreak.",
+          "Two assumptions worth stating. The bracket is run on plain seeding — 1 plays 8, 2 plays 7 and so on — because the actual rule lets the top three seeds pick their opponents, and modelling that means modelling how three managers choose rather than how twelve teams score.",
+          "The Toilet Bowl is run as losers-advance: lose in Week 15 and you move on to the Week 16 final, and the loser of that is last. It is the reading that matches the name.",
+          "Nothing here knows about injuries, byes or who is actually starting. It is thirteen weeks of scoring, dealt out again many times."
+        ]
+      },
+      "closing": "One game to go. Nassar and Jesse settle the first seed between themselves on Sunday and the pair of them account for just over sixty percent of the title odds, though Serge and Vlad at 7-6 are a more dangerous four seed than their record suggests. Six teams are already through; Will and Fish are all but through at 96.9%; Freeman and Manan hold the eighth seat at 84.0% after the worst week any team has had this season; and Rich, at 5-8, needs the one result that would turn a lost year into a title defence. At the bottom, Paul and Nick are 79.5% to host the draft party and also the likeliest to lose the Toilet Bowl at 32.1%, with David — who still owns the scoring record for another week — just behind them at 30.1%. Whatever else happens, the oldest number in the record book is coming down on Sunday."
+    },
     {
       "week": 12,
       "published": "December 1, 2026",
