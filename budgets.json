@@ -5,20 +5,20 @@
   "floor": 175,
   "ceiling": 225,
   "keeperSlots": 2,
-  "note": "Trades are keyed by ROSTER ID, not team name, because managers rename teams mid-season and a renamed team would silently stop matching. Roster ids never change. The names below are only labels for you reading this file -- the site always shows each team's current Sleeper name. Budgets are computed from this list, so the ledger and the numbers can never disagree. Constitution: nobody enters the draft above $225 or below $175, and nobody holds more than two keepers.",
+  "note": "Trades are keyed by ROSTER ID, not by name, because managers rename teams mid-season and a renamed team would silently stop matching. Roster ids never change. The names below are only labels for you reading this file -- the site shows each team's MANAGERS and never its Sleeper team name. Budgets are computed from this list, so the ledger and the numbers can never disagree. Constitution: nobody enters the draft above $225 or below $175, and nobody holds more than two keepers.",
   "rosterIds": {
-    "1": "pchin81 & nickox",
-    "2": "dolesh2",
-    "3": "rhlee13",
-    "4": "RoofKorean",
-    "5": "andrewhwang07",
-    "6": "Dougisme",
-    "7": "eduke87",
-    "8": "ChickenFriedFantasy & ChokeNoJoke",
-    "9": "jmelgares",
-    "10": "axesup & SofaKingdum",
-    "11": "Wdanders888 & jfishner",
-    "12": "TheNYFootballTeam"
+    "1": "Paul & Nick",
+    "2": "David",
+    "3": "Rich",
+    "4": "Peter",
+    "5": "Andrew",
+    "6": "Doug",
+    "7": "Eddie",
+    "8": "Freeman & Manan",
+    "9": "Jesse",
+    "10": "Serge & Vlad",
+    "11": "Will & Fish",
+    "12": "Nassar"
   },
   "trades": [
     {
@@ -27,8 +27,8 @@
       "dollars": 10,
       "to": "1",
       "from": "12",
-      "toLabel": "pchin81 & nickox",
-      "fromLabel": "TheNYFootballTeam",
+      "toLabel": "Paul & Nick",
+      "fromLabel": "Nassar",
       "players": [
         {
           "name": "Jameson Williams",
@@ -45,8 +45,8 @@
       "dollars": 10,
       "to": "1",
       "from": "7",
-      "toLabel": "pchin81 & nickox",
-      "fromLabel": "eduke87",
+      "toLabel": "Paul & Nick",
+      "fromLabel": "Eddie",
       "players": [
         {
           "name": "Jayden Daniels",
@@ -68,8 +68,8 @@
       "dollars": 8,
       "to": "4",
       "from": "9",
-      "toLabel": "RoofKorean",
-      "fromLabel": "jmelgares",
+      "toLabel": "Peter",
+      "fromLabel": "Jesse",
       "players": [
         {
           "name": "C.J. Stroud",
@@ -91,8 +91,8 @@
       "dollars": 10,
       "to": "2",
       "from": "9",
-      "toLabel": "dolesh2",
-      "fromLabel": "jmelgares",
+      "toLabel": "David",
+      "fromLabel": "Jesse",
       "players": [
         {
           "name": "Chris Godwin",
@@ -114,8 +114,8 @@
       "dollars": 5,
       "to": "1",
       "from": "5",
-      "toLabel": "pchin81 & nickox",
-      "fromLabel": "andrewhwang07",
+      "toLabel": "Paul & Nick",
+      "fromLabel": "Andrew",
       "players": [
         {
           "name": "Garrett Wilson",
@@ -152,8 +152,8 @@
       "dollars": 15,
       "to": "11",
       "from": "10",
-      "toLabel": "Wdanders888 & jfishner",
-      "fromLabel": "axesup & SofaKingdum",
+      "toLabel": "Will & Fish",
+      "fromLabel": "Serge & Vlad",
       "players": [
         {
           "name": "Justin Jefferson",
@@ -170,8 +170,8 @@
       "dollars": 10,
       "to": "11",
       "from": "6",
-      "toLabel": "Wdanders888 & jfishner",
-      "fromLabel": "Dougisme",
+      "toLabel": "Will & Fish",
+      "fromLabel": "Doug",
       "players": [
         {
           "name": "Derrick Henry",
@@ -193,8 +193,8 @@
       "dollars": 6,
       "to": "2",
       "from": "6",
-      "toLabel": "dolesh2",
-      "fromLabel": "Dougisme",
+      "toLabel": "David",
+      "fromLabel": "Doug",
       "players": [
         {
           "name": "Ladd McConkey",
@@ -216,8 +216,8 @@
       "dollars": 7,
       "to": "4",
       "from": "9",
-      "toLabel": "RoofKorean",
-      "fromLabel": "jmelgares",
+      "toLabel": "Peter",
+      "fromLabel": "Jesse",
       "players": [
         {
           "name": "T.J. Hockenson",
@@ -239,8 +239,8 @@
       "dollars": 15,
       "to": "5",
       "from": "12",
-      "toLabel": "andrewhwang07",
-      "fromLabel": "TheNYFootballTeam",
+      "toLabel": "Andrew",
+      "fromLabel": "Nassar",
       "players": [
         {
           "name": "Keenan Allen",
