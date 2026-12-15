@@ -1,6 +1,280 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "recaps": [
+    {
+      "week": 14,
+      "published": "December 15, 2026",
+      "headline": "Nassar Takes the Record and the Top Seed, and the Defending Champion Misses by Sixteen Points",
+      "lede": "The regular season is over. Nassar beat Jesse 167.98 to 154.26 in the one game that decided the top seed, finished on 2,197.44 points and took David Olesh's four-year-old scoring record off him by 151.26 — a margin bigger than some teams' best week. Behind that, the cruellest result of the year: Rich won his game, finished 6-8, and missed the Tamiki Cup by exactly 16.00 points of season scoring. Andrew lost to a 4-9 side and slid to the four seed. And Paul and Nick, 3-11 with the fewest points in the league, have the draft party on both counts.",
+      "games": [
+        {
+          "winner": "12",
+          "winnerPts": 167.98,
+          "loser": "9",
+          "loserPts": 154.26,
+          "tag": "First seed · all-time record",
+          "blurb": "The one game that mattered at the top, and Nassar won it going away in the second half of his lineup: Chuba Hubbard 39.50 on a one-dollar contract and Jameson Williams 31.50, the receiver he picked up from Paul and Nick for $10 back in Week 10. That is 71 points from two players who cost eleven dollars between them, which has been the whole season in miniature. He finishes 11-3 on 2,197.44 — the most anyone has scored in a Pegleg season by 151.26 — and takes the first seed and the first pick of the bracket. Jesse's 154.26 would have beaten eight of the other ten teams; Bryce Young went 28.18 and Amon-Ra St. Brown 25.20 and it was not close to enough. He is the two seed and picks second.",
+          "stat": "Chuba Hubbard 39.5 · Jameson Williams 31.5 · Bryce Young 28.18 (Jesse)"
+        },
+        {
+          "winner": "7",
+          "winnerPts": 154.16,
+          "loser": "11",
+          "loserPts": 99.12,
+          "tag": "Highest score of the week",
+          "blurb": "Jaxon Smith-Njigba scored 42.10, the best individual total of the week and the one Eddie had been waiting on all season from a $16 keeper. Matthew Golden added 25.40 and Chase Brown 21.00. Eddie wins, finishes 9-5, and takes the three seed on points over Andrew — 1,799.60 to 1,706.44 — which means he picks his own first-round opponent and Andrew does not. Will and Fish backed into the playoffs: Brenton Strange took a zero, Mike Evans managed 2.8, the Giants defense went minus two, and 99.12 was still enough to hold the eighth seat by 16.00 points over Rich.",
+          "stat": "Jaxon Smith-Njigba 42.1 · Matthew Golden 25.4 · Anthony Richardson Sr. 26.5 (Will & Fish)"
+        },
+        {
+          "winner": "3",
+          "winnerPts": 133.68,
+          "loser": "4",
+          "loserPts": 92.0,
+          "tag": "Won and still missed",
+          "blurb": "Rich did everything he could. Jordan Love 29.28, Tony Pollard 24.80, Travis Kelce 23.00, a comfortable win, and he still finishes ninth — 6-8, level on record with Freeman and Manan and with Will and Fish, and behind both on points. The defending champion misses the Tamiki Cup by 16.00 points spread across fourteen weeks, which is one bad Sunday from a receiver in October. He goes to the Toilet Bowl instead. Peter's year ends the way most of it went: DeVonta Smith 0.0, the Bills defense minus six, and 92.00 for a team that scored more points than two sides above it in the table.",
+          "stat": "Jordan Love 29.28 · Tony Pollard 24.8 · DeVonta Smith 0.0 (Peter)"
+        },
+        {
+          "winner": "10",
+          "winnerPts": 152.22,
+          "loser": "6",
+          "loserPts": 130.26,
+          "tag": "Fifth and sixth",
+          "blurb": "Chris Olave 27.60, Drake London 26.60 and a 21.50 from Cade Otton at tight end carried Serge and Vlad to 8-6 and the six seed. Doug scored 130.26, lost anyway, and finishes 8-6 with 1,853.96 points — the third-most in the league — as the five seed. That is the fourth different way this season his scoring has failed to turn into position, and it means one of the top three seeds will pick him in the first round rather than the other way round. Josh Allen went 35.14 in the loss.",
+          "stat": "Chris Olave 27.6 · Drake London 26.6 · Josh Allen 35.14 (Doug)"
+        },
+        {
+          "winner": "2",
+          "winnerPts": 125.72,
+          "loser": "5",
+          "loserPts": 85.76,
+          "tag": "Lowest score of the week",
+          "blurb": "David, 4-9 and playing for nothing but the Toilet Bowl seeding, put up 125.72 behind a 29.36 from Sam Darnold and knocked Andrew down a seed on the last day. Andrew's 85.76 was the worst score of the week by a distance and close to the worst of his season: AJ Barner 2.0, Tommy DeVito 2.82, the Bears defense nothing at all, and only James Cook's 26.70 keeping it respectable. He finishes 9-5, the same record as Eddie, 93.16 points behind him, and drops to the four seed — the one seed in the top four that does not get to choose.",
+          "stat": "Sam Darnold 29.36 · Ladd McConkey 18.0 · James Cook 26.7 (Andrew)"
+        },
+        {
+          "winner": "8",
+          "winnerPts": 125.68,
+          "loser": "1",
+          "loserPts": 106.78,
+          "tag": "The draft party is settled",
+          "blurb": "Freeman and Manan close the year 6-8 and in the playoffs as the seven seed, having never made a single trade — no players, no draft dollars, nothing — and still finishing above two teams that spent the deadline rebuilding. Jared Goff went 25.84 and Dylan Sampson 16.10. For Paul and Nick it is 3-11 and done: Baker Mayfield's 28.24 and Jakobi Meyers' 23.80 were the only two starters over twelve. They end on 1,460.58 points, fewest in the league, tied with Peter on wins and 129.90 behind him on points — so the worst record is theirs on the tiebreak, and so is the draft party.",
+          "stat": "Jared Goff 25.84 · Dylan Sampson 16.1 · Baker Mayfield 28.24 (Paul & Nick)"
+        }
+      ],
+      "studs": [
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pts": 42.1,
+          "team": "7",
+          "note": "K1 keeper, $16"
+        },
+        {
+          "name": "Chuba Hubbard",
+          "pts": 39.5,
+          "team": "12",
+          "note": "$1"
+        },
+        {
+          "name": "Josh Allen",
+          "pts": 35.14,
+          "team": "6",
+          "note": "$61, in a loss"
+        },
+        {
+          "name": "Jameson Williams",
+          "pts": 31.5,
+          "team": "12",
+          "note": "acquired for $10 in Week 10"
+        },
+        {
+          "name": "Sam Darnold",
+          "pts": 29.36,
+          "team": "2",
+          "note": "K1 keeper, $7"
+        },
+        {
+          "name": "Jordan Love",
+          "pts": 29.28,
+          "team": "3",
+          "note": "$28"
+        }
+      ],
+      "duds": [
+        {
+          "name": "Bills D/ST",
+          "pts": -6.0,
+          "team": "4"
+        },
+        {
+          "name": "Giants D/ST",
+          "pts": -2.0,
+          "team": "11",
+          "note": "made the playoffs anyway"
+        },
+        {
+          "name": "Bears D/ST",
+          "pts": 0.0,
+          "team": "5"
+        },
+        {
+          "name": "DeVonta Smith",
+          "pts": 0.0,
+          "team": "4",
+          "note": "$27"
+        },
+        {
+          "name": "Brenton Strange",
+          "pts": 0.0,
+          "team": "11"
+        },
+        {
+          "name": "Joe Milton",
+          "pts": 1.96,
+          "team": "2",
+          "note": "in a win"
+        }
+      ],
+      "notes": [
+        "Nassar finishes on 2,197.44 points, beating David Olesh's 2,046.18 from 2022 by 151.26. It is the first time anyone has cleared 2,100, never mind 2,200.",
+        "Rich misses the Tamiki Cup by 16.00 points. Three teams finished 6-8; the two ahead of him scored 1,679.60 and 1,615.62 to his 1,599.62. The defending champion is in the Toilet Bowl.",
+        "Eddie and Andrew both finished 9-5. Eddie takes the three seed and the right to pick his opponent by scoring 93.16 more points across the season.",
+        "Doug finishes with the third-most points in the league and the fifth seed, which is the single most Doug sentence available.",
+        "Freeman and Manan made no trades at all this season — not a player, not a dollar — and finished seventh, in the bracket.",
+        "Paul & Nick finish 3-11 with 1,460.58 points: both the worst record (on the tiebreak with Peter, who had 129.90 more) and the fewest points in the league. They host the draft party."
+      ],
+      "bracket": {
+        "kicker": "Regular season complete · Weeks 15-17",
+        "title": "The Brackets Are Set",
+        "intro": "Fourteen weeks done. The top eight are in the Tamiki Cup and the bottom four are in the Will McKay Toilet Bowl. Seeding is regular-season record first and total points as the tiebreak, which this year decided the three seed, the last playoff place and the draft party. Read the pick order below before Wednesday — the first round is not set by seed.",
+        "cup": {
+          "label": "Tamiki Cup",
+          "weeks": "Weeks 15, 16, 17",
+          "rows": [
+            {
+              "seed": 1,
+              "roster": "12",
+              "rec": "11-3",
+              "pf": 2197.44,
+              "note": "Picks first · by 4:00pm Wednesday",
+              "picker": true
+            },
+            {
+              "seed": 2,
+              "roster": "9",
+              "rec": "10-4",
+              "pf": 1869.94,
+              "note": "Picks second · by 5:00pm",
+              "picker": true
+            },
+            {
+              "seed": 3,
+              "roster": "7",
+              "rec": "9-5",
+              "pf": 1799.6,
+              "note": "Picks third · by 6:00pm",
+              "picker": true
+            },
+            {
+              "seed": 4,
+              "roster": "5",
+              "rec": "9-5",
+              "pf": 1706.44,
+              "note": "No pick — takes whoever is left",
+              "split": true
+            },
+            {
+              "seed": 5,
+              "roster": "6",
+              "rec": "8-6",
+              "pf": 1853.96
+            },
+            {
+              "seed": 6,
+              "roster": "10",
+              "rec": "8-6",
+              "pf": 1851.22
+            },
+            {
+              "seed": 7,
+              "roster": "8",
+              "rec": "6-8",
+              "pf": 1679.6
+            },
+            {
+              "seed": 8,
+              "roster": "11",
+              "rec": "6-8",
+              "pf": 1615.62
+            }
+          ],
+          "foot": "Above the line, the four seeds that pick. Below it, the four they pick from."
+        },
+        "toilet": {
+          "label": "Will McKay Toilet Bowl",
+          "weeks": "Weeks 15 and 16 only",
+          "rows": [
+            {
+              "seed": 9,
+              "roster": "3",
+              "rec": "6-8",
+              "pf": 1599.62
+            },
+            {
+              "seed": 10,
+              "roster": "2",
+              "rec": "5-9",
+              "pf": 1507.94
+            },
+            {
+              "seed": 11,
+              "roster": "4",
+              "rec": "3-11",
+              "pf": 1590.48
+            },
+            {
+              "seed": 12,
+              "roster": "1",
+              "rec": "3-11",
+              "pf": 1460.58,
+              "note": "Worst record and fewest points — hosts the draft party",
+              "loser": true
+            }
+          ],
+          "foot": "Two weeks, and you lose your way to the bottom. The two teams that lose in Week 15 meet in Week 16, and whoever loses that game has lost both weeks and is the Biggest Loser."
+        },
+        "rulesTitle": "How the first round is set",
+        "rules": [
+          "Seeds 1 to 4 play seeds 5 to 8, but the matchups are NOT fixed by seed.",
+          "The top three seeds pick their own first-round opponent out of the 5-8 group, in order of regular-season finish: the 1 seed picks first, then the 2 seed, then the 3 seed.",
+          "The 4 seed does not pick. They play whoever is left over.",
+          "The Toilet Bowl runs Weeks 15 and 16 only. You lose your way to the bottom: the two teams that lose in Week 15 meet in Week 16, and whoever loses that game has lost both weeks and is the Biggest Loser.",
+          "Only live teams may add or drop during the playoffs. The moment you are eliminated from either bracket, your roster locks."
+        ],
+        "deadlines": [
+          {
+            "seed": "1 seed",
+            "time": "4:00pm"
+          },
+          {
+            "seed": "2 seed",
+            "time": "5:00pm"
+          },
+          {
+            "seed": "3 seed",
+            "time": "6:00pm"
+          }
+        ],
+        "consequenceTitle": "The Biggest Loser Consequence — two half shares",
+        "consequence": [
+          "Half one is settled: Paul & Nick finished with the worst regular-season record, and the fewest points in the league, and host the in-person draft party.",
+          "Half two is still live: whoever loses the Will McKay Toilet Bowl owns the other half.",
+          "One team can own both. Paul & Nick are in the Toilet Bowl as the twelfth seed, so that is very much on the table."
+        ],
+        "rulesSource": "Picks are due on the Wednesday of Week 15 at the times above. Source: the Pegleg Dynasty Constitution, Playoff Rules, last updated 6/13/24. If the Constitution and the league's Google Doc ever disagree, the Doc wins — ping the commissioner."
+      },
+      "closing": "So the regular season ends with the scoring record broken by 151.26, a defending champion missing the playoffs by sixteen points, and the two nine-win teams separated by nothing but points for. Nassar picks first on Wednesday and has four of Doug, Serge and Vlad, Freeman and Manan, and Will and Fish to choose from — and the most dangerous of those, on points, is the five seed. Down the other end, Paul and Nick already own half the Biggest Loser Consequence and can collect the other half in two weeks. Picks are due Wednesday. Do not be the manager the commissioner has to chase."
+    },
     {
       "week": 13,
       "published": "December 8, 2026",
