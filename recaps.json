@@ -1,6 +1,267 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-17",
   "recaps": [
+    {
+      "week": 15,
+      "published": "December 17, 2026",
+      "headline": "The Picks Are In, and the Three Seed Made the Only Interesting One",
+      "lede": "Nassar took Will and Fish, Jesse took Freeman and Manan, and both of those were the obvious call. Then Eddie passed over Serge and Vlad, the six seed, to take Doug, the five — the only pick of the three that moved anything. It leaves Andrew, who had no choice to make, with the most dangerous team in the bottom half of the bracket, and it leaves the three seed with a game the numbers say he should narrowly lose rather than clearly lose. Nassar is a 49.5% favourite to win the whole thing, which is roughly the other seven put together.",
+      "preview": {
+        "kicker": "Week 15 · 100,000 simulated brackets",
+        "title": "Playoff Preview",
+        "intro": "The bracket is drawn and the first round is set. These are the odds out of 100,000 simulated playoffs, with every score drawn from that team's own fourteen weeks this season. The Cup runs three weeks, the Toilet Bowl two, and one of these twelve teams is going to spend the next fortnight trying very hard not to win.",
+        "rounds": [
+          {
+            "label": "Tamiki Cup · First round",
+            "when": "Week 15",
+            "matchups": [
+              {
+                "a": {
+                  "roster": "12",
+                  "seed": 1,
+                  "rec": "11-3",
+                  "pf": 2197.44,
+                  "win": 88.8
+                },
+                "b": {
+                  "roster": "11",
+                  "seed": 8,
+                  "rec": "6-8",
+                  "pf": 1615.62,
+                  "win": 11.2
+                },
+                "tag": "Biggest mismatch in the bracket",
+                "blurb": "The gap between first and eighth, and it is the widest in the bracket. Nassar averaged 156.96 a week and never once scored under 114; Will and Fish backed in at 6-8 and have been under 110 in seven of fourteen weeks — and their 1,615.62 is the lowest total left in the Cup. For this to be a game, the record-holder has to have the worst week of his season on the same Sunday the eight seed has one of its best."
+              },
+              {
+                "a": {
+                  "roster": "9",
+                  "seed": 2,
+                  "rec": "10-4",
+                  "pf": 1869.94,
+                  "win": 64.6
+                },
+                "b": {
+                  "roster": "8",
+                  "seed": 7,
+                  "rec": "6-8",
+                  "pf": 1679.6,
+                  "win": 35.4
+                },
+                "tag": null,
+                "blurb": "Jesse used all three of his deadline buys on this fortnight and Jonathan Taylor, Carnell Tate and Amon-Ra St. Brown are the reason he is the two seed. Freeman and Manan got here without making a single trade all year — not a player, not a dollar — which is either admirable or stubborn depending on how Sunday goes. Their 1,679.60 is the second-lowest of any team still alive in the Cup."
+              },
+              {
+                "a": {
+                  "roster": "7",
+                  "seed": 3,
+                  "rec": "9-5",
+                  "pf": 1799.6,
+                  "win": 48.6
+                },
+                "b": {
+                  "roster": "6",
+                  "seed": 5,
+                  "rec": "8-6",
+                  "pf": 1853.96,
+                  "win": 51.4
+                },
+                "tag": "The three seed's pick",
+                "blurb": "The one the three seed chose. Eddie passed over Serge and Vlad to take Doug, and on the numbers he was right to — see below. It is still the closest game of the round: Doug averaged 132.43 to Eddie's 128.54, and this is a coin flip that happens to be tilted about a point and a half Doug's way."
+              },
+              {
+                "a": {
+                  "roster": "5",
+                  "seed": 4,
+                  "rec": "9-5",
+                  "pf": 1706.44,
+                  "win": 35.3
+                },
+                "b": {
+                  "roster": "10",
+                  "seed": 6,
+                  "rec": "8-6",
+                  "pf": 1851.22,
+                  "win": 64.7
+                },
+                "tag": "The seed line says one thing",
+                "blurb": "Andrew is the four seed, so he did not get a say, and he has drawn the team nobody wanted. Serge and Vlad average 132.23 to Andrew's 121.89, and Andrew has gone under 110 in five of fourteen weeks — the most of anyone left in the Cup. The seed line says 4 over 6; everything else says the opposite."
+              }
+            ]
+          },
+          {
+            "label": "Will McKay Toilet Bowl · First round",
+            "when": "Week 15 · the loser advances",
+            "matchups": [
+              {
+                "a": {
+                  "roster": "3",
+                  "seed": 9,
+                  "rec": "6-8",
+                  "pf": 1599.62,
+                  "win": 60.0
+                },
+                "b": {
+                  "roster": "1",
+                  "seed": 12,
+                  "rec": "3-11",
+                  "pf": 1460.58,
+                  "win": 40.0
+                },
+                "tag": "Loser advances toward last",
+                "blurb": "Nothing good is at stake. The loser here goes to the Week 16 Biggest Loser game, the winner escapes to play for ninth. Rich has the better season behind him and the worse motivation in front of him; Paul and Nick already own half the Consequence and are trying not to collect the other half."
+              },
+              {
+                "a": {
+                  "roster": "2",
+                  "seed": 10,
+                  "rec": "5-9",
+                  "pf": 1507.94,
+                  "win": 44.2
+                },
+                "b": {
+                  "roster": "4",
+                  "seed": 11,
+                  "rec": "3-11",
+                  "pf": 1590.48,
+                  "win": 55.8
+                },
+                "tag": null,
+                "blurb": "The other half of the Toilet Bowl, and the closest game of the week on paper. David and Peter finished 5-9 and 3-11, but Peter scored 82.54 more points across the season than David did, which is the kind of fact that has defined his year."
+              }
+            ]
+          }
+        ],
+        "titleOdds": {
+          "label": "Chance of winning the Tamiki Cup",
+          "when": "all eight",
+          "tone": "good",
+          "rows": [
+            {
+              "roster": "12",
+              "pct": 49.5,
+              "sub": "#1 seed"
+            },
+            {
+              "roster": "9",
+              "pct": 13.5,
+              "sub": "#2 seed"
+            },
+            {
+              "roster": "10",
+              "pct": 12.2,
+              "sub": "#6 seed"
+            },
+            {
+              "roster": "6",
+              "pct": 9.6,
+              "sub": "#5 seed"
+            },
+            {
+              "roster": "7",
+              "pct": 7.6,
+              "sub": "#3 seed"
+            },
+            {
+              "roster": "8",
+              "pct": 3.5,
+              "sub": "#7 seed"
+            },
+            {
+              "roster": "5",
+              "pct": 3.0,
+              "sub": "#4 seed"
+            },
+            {
+              "roster": "11",
+              "pct": 1.1,
+              "sub": "#8 seed"
+            }
+          ]
+        },
+        "loserOdds": {
+          "label": "Chance of being the Biggest Loser",
+          "when": "owns the other half share",
+          "tone": "bad",
+          "rows": [
+            {
+              "roster": "1",
+              "pct": 32.9,
+              "sub": "#12 seed"
+            },
+            {
+              "roster": "2",
+              "pct": 27.9,
+              "sub": "#10 seed"
+            },
+            {
+              "roster": "4",
+              "pct": 20.3,
+              "sub": "#11 seed"
+            },
+            {
+              "roster": "3",
+              "pct": 18.9,
+              "sub": "#9 seed"
+            }
+          ]
+        },
+        "pick": {
+          "title": "Was Eddie right to take Doug?",
+          "body": [
+            "Yes, and by more than it looks. Doug and Serge and Vlad finished the season two tenths of a point apart on average — 132.43 against 132.23 — so on scoring alone there was nothing to choose between them. The difference is shape. Doug is the most volatile team in the league: a standard deviation of 30.45, a 199.32 in Week 1 and an 87.18 in Week 7. Serge and Vlad sit at 23.77 and spend most of their weeks parked between 130 and 155.",
+            "A 150-point week beats Eddie by the same amount as a 131-point week does, so Doug's ceiling is wasted and his floor is not. Doug dropped below Eddie's median week in six of fourteen Sundays; Serge and Vlad did it in four. Running the whole bracket both ways, with nothing else changed, Eddie's pick is worth 6.4 points of first-round win probability — and it handed the problem to Andrew, who did not get a vote."
+          ],
+          "col0": "",
+          "col1": "Took Doug",
+          "col2": "If he'd taken Serge & Vlad",
+          "col3": "Difference",
+          "rows": [
+            {
+              "label": "Eddie wins Week 15",
+              "actual": 48.6,
+              "alt": 42.2
+            },
+            {
+              "label": "Eddie wins the Cup",
+              "actual": 7.6,
+              "alt": 6.8
+            },
+            {
+              "label": "Andrew wins Week 15",
+              "actual": 35.3,
+              "alt": 38.1
+            },
+            {
+              "label": "Doug wins Week 15",
+              "actual": 51.4,
+              "alt": 61.9
+            },
+            {
+              "label": "Serge & Vlad win Week 15",
+              "actual": 64.7,
+              "alt": 57.8
+            }
+          ]
+        },
+        "methodTitle": "How these were worked out",
+        "method": [
+          "Every playoff score is drawn at random from that team's own fourteen weekly scores this season, with replacement. It keeps each roster's real average and its real week-to-week swing without pretending any of it is a neat bell curve.",
+          "The first-round matchups are not modelled or assumed — they are the pairings Sleeper has actually drawn after the three picks were made.",
+          "One assumption remains: the semi-finals pair the winners of the first two games and the winners of the last two, which is the standard shape of this bracket.",
+          "The Toilet Bowl is run as losers-advance over two weeks: the two teams that lose in Week 15 meet in Week 16, and whoever loses that game is the Biggest Loser.",
+          "Nothing here knows about injuries, byes, matchups or who is actually starting. It is fourteen weeks of scoring, dealt out again many times."
+        ]
+      },
+      "notes": [
+        "Nassar is a 49.5% favourite to win the Tamiki Cup — about as likely as the other seven teams combined, and he has the easiest first-round game as well.",
+        "Serge and Vlad have the third-best title odds in the bracket at 12.2%, from the six seed, because they drew the weakest of the top four.",
+        "Andrew has the lowest title odds of anyone in the top six at 3.0%. He finished 9-5 and the four seed is the one place in the bracket with no pick and no protection.",
+        "Doug and Serge and Vlad finished two tenths of a point apart on season average. Doug's standard deviation is 30.45, theirs is 23.77 — which is the whole reason Eddie chose the one he chose.",
+        "Paul and Nick are 32.9% to be the Biggest Loser and already hold the draft-party half share, so there is roughly a one-in-three chance one team owns the whole Consequence."
+      ],
+      "closing": "Three of the four first-round games are closer than their seed lines suggest, and the one that is not involves a team that just broke the league scoring record by 151 points. Eddie made the only pick that mattered and made it correctly. Andrew, who finished with the same record, got handed the consequence of it. And at the bottom, the two teams playing for the right not to be remembered face each other on Sunday with everything to lose by winning nothing at all."
+    },
     {
       "week": 14,
       "published": "December 15, 2026",
