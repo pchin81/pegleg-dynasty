@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "recaps": [
     {
       "week": 15,
-      "sortKey": 15.5,
-      "label": "Week 15 · Monday",
-      "eyebrow": "Week 15 · Monday morning",
-      "gamesTitle": "The Four That Are Settled",
-      "published": "December 21, 2026",
-      "headline": "Four Games Down, Two to Go, and Both of Them Are Patriots at Chiefs",
-      "lede": "Four of the six playoff games are already settled. Nassar, Jesse and Serge and Vlad are through to the Tamiki Cup semi-finals, Peter has escaped the Biggest Loser game and David has not. The other two are still open, and they have ended up at the same place: New England at Kansas City tonight. Doug needs Patrick Mahomes and the Chiefs defense to hold off Eddie's Hunter Henry; Rich needs Travis Kelce to hold off Paul and Nick's Rhamondre Stevenson. Chiefs points send Doug to the semis and Paul and Nick to the Biggest Loser game. Patriots points do the opposite in both.",
+      "sortKey": 15.9,
+      "label": "Week 15",
+      "eyebrow": "Week 15 · Tamiki Cup first round",
+      "gamesTitle": "Every Game",
+      "published": "December 22, 2026",
+      "headline": "Eddie Wins by 0.92 on a Substitution He Set Up Before Kickoff",
+      "lede": "Four of the six first-round games were settled before Monday night and none of them changed. The fifth was the closest game of the entire season: Eddie beat Doug 144.82 to 143.90, by the same 0.92 that decided the tightest game of the regular season back in Week 8. He was 24.06 behind on Monday morning and the league app had him at roughly one percent, which turned out to be the wrong question. Trevor Lawrence was questionable with a concussion and Eddie had nominated Justin Herbert as his auto-sub. Lawrence was ruled out, the substitution went through, and Herbert's 22.44 from Thursday night replaced a 0.00 that was never going to count. Hunter Henry's 15.00 on Monday did the rest. Elsewhere Serge and Vlad posted the best score of the round, Nassar cleared 150 again, and Paul and Nick are one game from owning the entire Biggest Loser Consequence.",
       "games": [
         {
           "winner": "10",
@@ -17,17 +17,26 @@
           "loser": "5",
           "loserPts": 132.74,
           "tag": "Highest score of the round",
-          "blurb": "The highest score of the round, and the result the preview said was coming: the six seed was a 64.7% favourite over the four, and so it proved. Caleb Williams went 32.54, Christian McCaffrey 28.2, and Pat Bryant chipped in 21.4 off the waiver wire. Drake London took a zero and it did not matter. Andrew's 132.74 would have beaten half this bracket and instead ends a 9-5 season in one week — the price of being the one seed in the top four with no pick to make.",
-          "stat": "Caleb Williams 32.54 · Christian McCaffrey 28.2 · Tetairoa McMillan 34.1 (Andrew)"
+          "stat": "Caleb Williams 32.54 · Christian McCaffrey 28.2 · Tetairoa McMillan 34.1 (Andrew)",
+          "blurb": "The six seed keeps going. Caleb Williams went 32.54, Christian McCaffrey 28.2 and Pat Bryant 21.4 off the waiver wire, and Serge and Vlad posted the best score of the round with Drake London contributing nothing at all. Andrew's 132.74 was the fourth-best losing score of the weekend and ends a 9-5 season in a single afternoon — Tetairoa McMillan's 34.1 was the highest individual total anyone managed, and it bought him nothing. The four seed had no pick to make and drew the team the top three had all declined to touch."
+        },
+        {
+          "winner": "12",
+          "winnerPts": 152.02,
+          "loser": "11",
+          "loserPts": 110.14,
+          "tag": "Top seed, and the record keeps growing",
+          "stat": "Dak Prescott 28.04 · Ja'Marr Chase 27.1 · Malik Nabers 21.4 (Will & Fish)",
+          "blurb": "Nassar finished on 152.02 after Kenneth Walker added 24.8 on Monday night to a game that was already won. Dak Prescott 28.04, Ja'Marr Chase 27.1 and Chuba Hubbard 26.0 did the work; CeeDee Lamb's 4.1 and Isaiah Likely's 4.0 did not matter. Will and Fish bow out at 110.14 with Malik Nabers top-scoring on 21.4. The eight seed got the one draw nobody wanted and the record-holder never looked troubled."
         },
         {
           "winner": "4",
           "winnerPts": 145.66,
           "loser": "2",
-          "loserPts": 92.44,
-          "tag": "Second-highest score, in the Toilet Bowl",
-          "blurb": "Peter put up 145.66 — the second-highest score of the entire round — in the Toilet Bowl, which is the most 2026 thing that has happened to him. Khalil Shakir 25.0, Blake Corum 23.4, Rome Odunze and DeVonta Smith both clearing 15. He escapes to play for ninth. David's 92.44 sends him to the Week 16 Biggest Loser game, where the other half of the Consequence is decided.",
-          "stat": "Khalil Shakir 25.0 · Blake Corum 23.4 · Christian Watson 17.6 (David)"
+          "loserPts": 93.84,
+          "tag": "Third-highest score, in the Toilet Bowl",
+          "stat": "Khalil Shakir 25.0 · Blake Corum 23.4 · Christian Watson 17.6 (David)",
+          "blurb": "Peter put up 145.66, the third-best score of the round, in the bracket for the four worst teams in the league — which is the 2026 season in one line. Khalil Shakir 25.0, Blake Corum 23.4, DeVonta Smith 19.9. He escapes to the ninth-place game. David's 93.84 sends him to the Week 16 match that decides the Biggest Loser, where the other half of the Consequence is settled."
         },
         {
           "winner": "9",
@@ -35,80 +44,205 @@
           "loser": "8",
           "loserPts": 93.12,
           "tag": "Two seed, comfortably",
-          "blurb": "Jesse's deadline is still paying. Bryce Young 30.5, Brock Purdy 22.58, Ashton Jeanty 22.5, and the two seed is into the semi-finals at a canter. Freeman and Manan finish the season the way they played it: no trades, no dollars spent, no fuss, and 93.12 on the day it mattered. Jared Goff's 6.58 was the problem. They were the seven seed and the lowest scorers left in the bracket bar one, and the maths caught up.",
-          "stat": "Bryce Young 30.5 · Brock Purdy 22.58 · Tommy Tremble 17.0 (Freeman & Manan)"
+          "stat": "Bryce Young 30.5 · Brock Purdy 22.58 · Tommy Tremble 17.0 (Freeman & Manan)",
+          "blurb": "Bryce Young 30.5, Brock Purdy 22.58 and Ashton Jeanty 22.5, and Jesse is into the semi-finals without needing a fourth contributor. Freeman and Manan finish on 93.12, the lowest score of the round, which is a fitting end to a season spent entirely on the roster they drafted: no trades, no draft dollars moved, no FAAB of consequence. They were the seven seed and they were never likely to out-score the two."
         },
         {
-          "winner": "12",
-          "winnerPts": 127.22,
-          "loser": "11",
-          "loserPts": 110.14,
-          "tag": "Top seed clinched",
-          "blurb": "Nassar is through without needing to be anywhere near his best. Dak Prescott went 28.04 and Ja'Marr Chase 27.1, but CeeDee Lamb managed 4.1 and Isaiah Likely 4.0, and 127.22 is some way below the 156.96 he averaged in the regular season. It was still comfortably enough. Will and Fish got 21.4 from Malik Nabers and 18.2 from Jonah Coleman and bow out at 110.14, which is roughly the season they had: never quite enough, always close enough to be annoying.",
-          "stat": "Dak Prescott 28.04 · Ja'Marr Chase 27.1 · Malik Nabers 21.4 (Will & Fish)"
+          "winner": "7",
+          "winnerPts": 144.82,
+          "loser": "6",
+          "loserPts": 143.9,
+          "tag": "Closest game of the season",
+          "stat": "Justin Herbert 22.44 · DJ Moore 29.3 · Josh Allen 32.54 (Doug)",
+          "blurb": "Nine-tenths of a point, and it was won on Tuesday of last week. Trevor Lawrence carried a concussion designation all week, so Eddie nominated Justin Herbert as his auto-substitute and then watched Herbert put up 22.44 on Thursday night from the bench. When Lawrence was ruled out on Sunday the swap went through and those points moved into the starting lineup. Monday morning the board still showed Lawrence's 0.00 and a 24.06 deficit, which is why the live number had Eddie at about one percent — it was reading a quarterback slot that had already been replaced. Hunter Henry's 15.00 at Arrowhead closed the rest. Doug got 32.54 from Josh Allen and 30.2 from Jahmyr Gibbs, scored 143.90, the fifth-best total of the round, and is out by nine-tenths of a point. He finishes the season third in the league for points. That has been his whole year."
+        },
+        {
+          "winner": "3",
+          "winnerPts": 124.52,
+          "loser": "1",
+          "loserPts": 94.5,
+          "tag": "The draft party host is in the Biggest Loser game",
+          "stat": "Jordan Love 27.3 · Tee Higgins 21.6 · Braelon Allen 20.6 (Paul & Nick)",
+          "blurb": "Rich got 11.2 from Travis Kelce on Monday night and that was comfortably enough. Jordan Love 27.3, Tee Higgins 21.6 and Brock Bowers 20.0 take the defending champion to the ninth-place game. Rhamondre Stevenson's 16.4 was never going to cover a 35-point gap, and Paul and Nick's 94.50 means they now carry the draft-party half share into a Week 16 match against David for the other half. One team can own the whole Consequence, and they are ninety minutes of football from doing it."
         }
       ],
-      "live": {
-        "kicker": "Decided tonight · New England at Kansas City",
-        "title": "Still Up in the Air",
-        "intro": "Two games are not finished, and every player left in either of them is in tonight's game. One result settles both: the Chiefs side of the ball carries Doug and Rich, the Patriots side carries Eddie and Paul and Nick.",
-        "games": [
-          {
-            "tag": "Tamiki Cup · last semi-final place",
-            "a": {
-              "roster": "6",
-              "pts": 131.44,
-              "seed": 5,
-              "left": [
-                "Patrick Mahomes",
-                "Chiefs D/ST"
-              ]
-            },
-            "b": {
-              "roster": "7",
-              "pts": 107.38,
-              "seed": 3,
-              "left": [
-                "Hunter Henry"
-              ]
-            },
-            "mid": "leads by",
-            "need": "Eddie needs Hunter Henry to outscore Patrick Mahomes and the Chiefs defense combined by more than 24.06.",
-            "blurb": "This is the game Eddie chose, and the volatility that made Doug the right pick is exactly what turned up: Josh Allen 32.54 and Jahmyr Gibbs 30.2 on the same afternoon. Eddie's problem was at quarterback, where Trevor Lawrence returned 0.00. One tight end against a quarterback and a defense is not a position anyone wants, and it needs a Patriots night and a very quiet one in Kansas City."
-          },
-          {
-            "tag": "Toilet Bowl · the loser goes to the Biggest Loser game",
-            "a": {
-              "roster": "3",
-              "pts": 113.32,
-              "seed": 9,
-              "left": [
-                "Travis Kelce"
-              ]
-            },
-            "b": {
-              "roster": "1",
-              "pts": 78.1,
-              "seed": 12,
-              "left": [
-                "Rhamondre Stevenson"
-              ]
-            },
-            "mid": "leads by",
-            "need": "Paul and Nick need Rhamondre Stevenson to outscore Travis Kelce by more than 35.22.",
-            "blurb": "Remember the shape of this bracket: losing here means advancing to the Week 16 game that decides the Biggest Loser, so both of these teams are trying to win. Paul and Nick put up 78.10, the lowest score of the round, and already hold the draft-party half share — so if Stevenson cannot find 35 points on Kelce tonight, they go to Week 16 against David with the whole Consequence live."
-          }
-        ]
-      },
-      "notes": [
-        "All four settled games went to the team the preview favoured: Nassar at 88.8%, Jesse at 64.6%, Serge and Vlad at 64.7% and Peter at 55.8%.",
-        "Serge and Vlad's 156.04 is the highest score of the round and came from the six seed, over the four. They were the team nobody in the top three wanted to pick, and Andrew had no choice in the matter.",
-        "Peter's 145.66 is the second-highest score of the round and it happened in the Toilet Bowl. He has now scored 150 or more three times since Week 12 while finishing 3-11.",
-        "Paul and Nick's 78.10 is the lowest score of the round. They already own the draft-party half share, and losing tonight would put them in the Week 16 game for the other half.",
-        "Nassar is through with Kenneth Walker still to play tonight, so the top seed's score will rise even though the result cannot change.",
-        "The semi-finals are Nassar against Serge and Vlad, and Jesse against whoever comes out of Doug and Eddie."
+      "studs": [
+        {
+          "name": "Tetairoa McMillan",
+          "pts": 34.1,
+          "team": "5",
+          "note": "in a loss"
+        },
+        {
+          "name": "Caleb Williams",
+          "pts": 32.54,
+          "team": "10",
+          "note": "$40"
+        },
+        {
+          "name": "Josh Allen",
+          "pts": 32.54,
+          "team": "6",
+          "note": "$61, in a loss"
+        },
+        {
+          "name": "Bryce Young",
+          "pts": 30.5,
+          "team": "9",
+          "note": "$7"
+        },
+        {
+          "name": "Jahmyr Gibbs",
+          "pts": 30.2,
+          "team": "6",
+          "note": "K2 keeper, $41, in a loss"
+        },
+        {
+          "name": "DJ Moore",
+          "pts": 29.3,
+          "team": "7",
+          "note": "$12"
+        }
       ],
-      "closing": "So the bracket is three-quarters drawn. Nassar plays Serge and Vlad in a semi-final between the top seed and the team that has looked most dangerous all month, and Jesse waits on tonight. Down the other end, David is already in the Biggest Loser game and will be joined by Paul and Nick unless Rhamondre Stevenson has the game of his life. Two fantasy seasons, and a share of the draft party, now ride on a Monday night in Kansas City. Full write-up once it is over."
+      "duds": [
+        {
+          "name": "Drake London",
+          "pts": 0.0,
+          "team": "10",
+          "note": "$26, won by 23 anyway"
+        },
+        {
+          "name": "Jacory Croskey-Merritt",
+          "pts": 1.4,
+          "team": "8"
+        },
+        {
+          "name": "Tyler Higbee",
+          "pts": 1.4,
+          "team": "2"
+        },
+        {
+          "name": "Chig Okonkwo",
+          "pts": 1.9,
+          "team": "1"
+        },
+        {
+          "name": "Kedon Slovis",
+          "pts": 2.68,
+          "team": "5",
+          "note": "at quarterback, in an elimination game"
+        },
+        {
+          "name": "Baker Mayfield",
+          "pts": 3.88,
+          "team": "1",
+          "note": "$18"
+        }
+      ],
+      "notes": [
+        "Eddie beat Doug by 0.92. Monday night added 15.00 to his total and 12.46 to Doug's, so the game was not decided at Arrowhead — on Monday-night scoring alone it finishes 143.90 to 122.38 and Doug goes through.",
+        "It was decided by an auto-substitution set up before the week started. Trevor Lawrence was questionable with a concussion; Eddie nominated Justin Herbert behind him. Lawrence was inactive, the sub triggered, and Herbert's 22.44 from Thursday counted. David had the same thing happen in the Toilet Bowl — Darren Waller out, Tyler Higbee's 1.40 in — and it made no difference to his result.",
+        "The one percent that was going round on Monday was computed on a lineup that no longer applied: the board still showed Lawrence's 0.00 in the quarterback slot while the substitution was pending. Eddie's real deficit was never 24.06.",
+        "0.92 is the closest margin of the season, and the second time that exact number has decided a game: Paul and Nick beat Peter by 0.92 in Week 8.",
+        "Doug scored 143.90, the fifth-highest total of the round, and is out. He finishes the season with the third-most points in the league and nothing to show for it.",
+        "Serge and Vlad's 156.04 was the best score of the round and their second straight week over 150. They meet the top seed in the semi-final.",
+        "Peter's 145.66 was the third-best score of the round, posted in the Toilet Bowl. He has now scored 145 or more four times since Week 12.",
+        "Paul and Nick already hold the draft-party half share and face David in the Week 16 Biggest Loser game. Lose and they own the whole Consequence."
+      ],
+      "bracket": {
+        "kicker": "Week 16 · what is left",
+        "title": "The Semi-Finals, and the Game Nobody Wants",
+        "intro": "Four teams left in the Tamiki Cup, two weeks to go. In the Toilet Bowl the two teams that lost on Sunday now meet to decide the Biggest Loser, and the two that won play for ninth. Everything below is set.",
+        "cup": {
+          "label": "Tamiki Cup · Semi-finals",
+          "weeks": "Week 16",
+          "rows": [
+            {
+              "seed": 1,
+              "roster": "12",
+              "rec": "11-3",
+              "pf": 152.02,
+              "note": "Semi-final one — against Serge & Vlad",
+              "picker": true
+            },
+            {
+              "seed": 6,
+              "roster": "10",
+              "rec": "8-6",
+              "pf": 156.04,
+              "note": "Best score of the round",
+              "split": true
+            },
+            {
+              "seed": 2,
+              "roster": "9",
+              "rec": "10-4",
+              "pf": 135.48,
+              "note": "Semi-final two — against Eddie",
+              "picker": true
+            },
+            {
+              "seed": 3,
+              "roster": "7",
+              "rec": "9-5",
+              "pf": 144.82,
+              "note": "Through by 0.92, on an auto-sub"
+            }
+          ],
+          "foot": "Scores shown are Week 15, not the season. The final and the third-place game are Week 17."
+        },
+        "toilet": {
+          "label": "Will McKay Toilet Bowl · Week 16",
+          "weeks": "The last week",
+          "rows": [
+            {
+              "seed": 9,
+              "roster": "3",
+              "rec": "6-8",
+              "pf": 124.52,
+              "note": "Won — plays Peter for ninth"
+            },
+            {
+              "seed": 11,
+              "roster": "4",
+              "rec": "3-11",
+              "pf": 145.66,
+              "note": "Won — plays Rich for ninth",
+              "split": true
+            },
+            {
+              "seed": 10,
+              "roster": "2",
+              "rec": "5-9",
+              "pf": 93.84,
+              "note": "Lost — in the Biggest Loser game"
+            },
+            {
+              "seed": 12,
+              "roster": "1",
+              "rec": "3-11",
+              "pf": 94.5,
+              "note": "Lost — in the Biggest Loser game, and already holds the draft party",
+              "loser": true
+            }
+          ],
+          "foot": "The two teams that lost in Week 15 meet in Week 16. Whoever loses that game has lost both weeks and is the Biggest Loser."
+        },
+        "rulesTitle": "Still to be settled",
+        "rules": [
+          "Tamiki Cup semi-finals in Week 16: Nassar against Serge and Vlad, Jesse against Eddie. The final is Week 17.",
+          "The Biggest Loser game in Week 16: Paul and Nick against David. The loser owns half the Consequence.",
+          "Paul and Nick already own the other half, for the worst regular-season record and the fewest points. One team can own both.",
+          "Only live teams may add or drop. Once you are eliminated from either bracket your roster locks."
+        ],
+        "consequenceTitle": "The Biggest Loser Consequence",
+        "consequence": [
+          "Half one, settled in Week 14: Paul and Nick host the in-person draft party.",
+          "Half two, settled this Sunday: whoever loses Paul and Nick against David."
+        ],
+        "rulesSource": "Source: the Pegleg Dynasty Constitution, Playoff Rules. If the Constitution and the league's Google Doc ever disagree, the Doc wins — ping the commissioner."
+      },
+      "closing": "Two weeks left. Nassar has the top seed, the scoring record and a semi-final against the only team that outscored him this round; Jesse plays Eddie for the other place in the final. Doug goes out having scored more points than all but two teams in the league, beaten by nine-tenths of a point and by an opponent who read an injury report properly on Tuesday. That is the whole game, really. And at the bottom, Paul and Nick play David on Sunday with the entire Biggest Loser Consequence on the table — the draft party is already theirs, and the other half is one bad afternoon away."
     },
     {
       "week": 15,
@@ -369,7 +503,9 @@
         "Doug and Serge and Vlad finished two tenths of a point apart on season average. Doug's standard deviation is 30.45, theirs is 23.77 — which is the whole reason Eddie chose the one he chose.",
         "Paul and Nick are 32.9% to be the Biggest Loser and already hold the draft-party half share, so there is roughly a one-in-three chance one team owns the whole Consequence."
       ],
-      "closing": "Three of the four first-round games are closer than their seed lines suggest, and the one that is not involves a team that just broke the league scoring record by 151 points. Eddie made the only pick that mattered and made it correctly. Andrew, who finished with the same record, got handed the consequence of it. And at the bottom, the two teams playing for the right not to be remembered face each other on Sunday with everything to lose by winning nothing at all."
+      "closing": "Three of the four first-round games are closer than their seed lines suggest, and the one that is not involves a team that just broke the league scoring record by 151 points. Eddie made the only pick that mattered and made it correctly. Andrew, who finished with the same record, got handed the consequence of it. And at the bottom, the two teams playing for the right not to be remembered face each other on Sunday with everything to lose by winning nothing at all.",
+      "label": "Week 15 · Preview",
+      "sortKey": 15.1
     },
     {
       "week": 14,
