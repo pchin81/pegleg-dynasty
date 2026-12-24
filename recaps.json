@@ -1,6 +1,156 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-24",
   "recaps": [
+    {
+      "week": 16,
+      "label": "Week 16",
+      "eyebrow": "Week 16 · Semi-finals",
+      "published": "December 24, 2026",
+      "headline": "Three Games Left That Matter, and One of Them Decides Who Owns the Whole Consequence",
+      "lede": "Six teams are done and locked. What is left is two semi-finals and the game at the other end of the league that nobody wants to play. Nassar carries a 50.8% chance of the Cup into a semi-final against the only team currently on a three-week run over 150. Jesse and Eddie is the tightest game of the round, four points of season average between them. And Paul and Nick play David in a near coin flip where the loser owns the second half of the Biggest Loser Consequence — and Paul and Nick already own the first.",
+      "preview": {
+        "kicker": "Week 16 · 100,000 simulated finishes",
+        "title": "Semi-Final Preview",
+        "intro": "Three games with something at stake. The Tamiki Cup semi-finals send one of four teams to next week's final, and the Biggest Loser game settles the half share that has been hanging over the bottom of the table since Week 14. Sleeper also lists consolation matches for the other six teams; they decide nothing, those rosters are locked, and they are not covered here.",
+        "rounds": [
+          {
+            "label": "Tamiki Cup · Semi-finals",
+            "when": "Week 16 · final is Week 17",
+            "matchups": [
+              {
+                "a": {
+                  "roster": "12",
+                  "seed": 1,
+                  "rec": "11-3",
+                  "pf": 156.63,
+                  "win": 68.8
+                },
+                "b": {
+                  "roster": "10",
+                  "seed": 6,
+                  "rec": "8-6",
+                  "pf": 133.82,
+                  "win": 31.2
+                },
+                "tag": "The top seed against the hottest team",
+                "blurb": "Nassar has averaged 156.63 a week across fifteen weeks, 22.81 more than Serge and Vlad, and has cleared 150 in eight of them. He has also not scored under 114.16 all season, which is the single most intimidating number in this bracket — there is no bad week to catch him on. Against that, Serge and Vlad are the only team in the league currently on three straight weeks over 150: 162.84, 152.22 and 156.04, the last of those the best score of the first round. They have been the better team for a month. He has been the better team for a season."
+              },
+              {
+                "a": {
+                  "roster": "9",
+                  "seed": 2,
+                  "rec": "10-4",
+                  "pf": 133.69,
+                  "win": 55.2
+                },
+                "b": {
+                  "roster": "7",
+                  "seed": 3,
+                  "rec": "9-5",
+                  "pf": 129.63,
+                  "win": 44.8
+                },
+                "tag": "Four points apart",
+                "blurb": "The closest game of the round and close to a coin flip. Jesse averages 133.69, Eddie 129.63 — four points across fifteen weeks. Eddie is the steadiest of the four left, with the smallest spread in the bracket, though that average is dragged by the 75.56 he posted in Week 13 and flattered by the way he got out of the first round. Jesse spent the whole deadline buying for exactly this fortnight, and Jonathan Taylor, Carnell Tate and Amon-Ra St. Brown have one more week to justify the twenty-five dollars."
+              }
+            ]
+          },
+          {
+            "label": "Will McKay Toilet Bowl · The Biggest Loser game",
+            "when": "Week 16 · the bar shows who WINS; the loser is last",
+            "matchups": [
+              {
+                "a": {
+                  "roster": "2",
+                  "seed": 10,
+                  "rec": "5-9",
+                  "pf": 106.79,
+                  "win": 52.9
+                },
+                "b": {
+                  "roster": "1",
+                  "seed": 12,
+                  "rec": "3-11",
+                  "pf": 103.67,
+                  "win": 47.1
+                },
+                "tag": "Winner escapes · loser owns the other half share",
+                "blurb": "The bar above is the chance of winning, as it is on every card here — so the smaller number is the one you want, because the loser of this game is the Biggest Loser. Both of these teams lost in Week 15, which in this bracket is how you get here. David averages 106.79 to Paul and Nick's 103.67, so three points separate them over a full season and the simulation can barely split them. The difference is shape: Paul and Nick are the most consistent team in the league, with the smallest week-to-week spread of all twelve, and what they are consistent at is scoring about a hundred. Their best week all year is 131.50; David has beaten that twice. Paul and Nick already host the draft party for the worst record and the fewest points, so a loss here hands one team the entire Consequence for the first time."
+              }
+            ]
+          }
+        ],
+        "titleOdds": {
+          "label": "Chance of winning the Tamiki Cup",
+          "when": "four left",
+          "tone": "good",
+          "rows": [
+            {
+              "roster": "12",
+              "pct": 50.8,
+              "sub": "#1 seed"
+            },
+            {
+              "roster": "9",
+              "pct": 19.0,
+              "sub": "#2 seed"
+            },
+            {
+              "roster": "10",
+              "pct": 17.2,
+              "sub": "#6 seed"
+            },
+            {
+              "roster": "7",
+              "pct": 13.1,
+              "sub": "#3 seed"
+            }
+          ]
+        },
+        "loserOdds": {
+          "label": "Chance of being the Biggest Loser",
+          "when": "settled Sunday",
+          "tone": "bad",
+          "rows": [
+            {
+              "roster": "1",
+              "pct": 52.9,
+              "sub": "#12 seed"
+            },
+            {
+              "roster": "2",
+              "pct": 47.1,
+              "sub": "#10 seed"
+            }
+          ]
+        },
+        "pick": {
+          "title": "Why the six seed is better placed than the three",
+          "body": [
+            "Eddie is more likely to reach the final than Serge and Vlad — 44.8% against 31.2% — and less likely to win it: 13.1% against 17.2%. That is not a quirk of the simulation, it is the bracket.",
+            "Serge and Vlad can only reach the final by beating Nassar, which means that in every run where they get there, the best team in the league is already out and they face Jesse or Eddie. They win 55% of the finals they reach. Eddie's route is the opposite: he is favoured against nobody in the final, because the team waiting for him is most often the one averaging 156.63. He wins 29% of the finals he reaches. Beating the top seed in a semi-final is worth more than avoiding him.",
+            "The most likely final is Nassar against Jesse at 38.0%, then Nassar against Eddie at 30.8%. In two runs out of three, the record-holder is still standing next week."
+          ]
+        },
+        "methodTitle": "How these were worked out",
+        "method": [
+          "Every score is drawn at random from that team's own fifteen weekly scores this season, with replacement — Week 15 is now in the pool, because a playoff week is a real week of scoring.",
+          "The matchups are not assumed: they are the pairings Sleeper has drawn for Week 16.",
+          "The Cup runs a semi-final this week and the final next week. The Biggest Loser game is a single week, and the loser owns the half share.",
+          "As a check, each of the three games was also worked out exhaustively over every one of the 225 possible pairings of the two teams' actual weekly scores. All three agree with the simulation to within a tenth of a point.",
+          "Nothing here knows about injuries, byes or who is actually starting. It is fifteen weeks of scoring, dealt out again many times."
+        ]
+      },
+      "notes": [
+        "Nassar is 50.8% to win the Tamiki Cup — marginally more than the other three teams put together, who add to 49.3%.",
+        "Serge and Vlad are the only team in the league on a current run of three straight weeks over 150. They scored the best total of the first round.",
+        "Nassar has not scored below 114.16 in any of fifteen weeks. Every other team left has at least one week under 100.",
+        "Jesse against Eddie is four points of season average apart and the simulation splits it 55.2 to 44.8.",
+        "Paul and Nick have the smallest week-to-week spread of any team in the league, and the lowest average. Their best week of the season, 131.50, is below David's average in his good months.",
+        "One team has never owned both halves of the Biggest Loser Consequence. Paul and Nick are one defeat from it."
+      ],
+      "closing": "So: Nassar against the team that has been better than him for a month, Jesse against the team that got here on a substitution set up before kickoff, and at the other end two sides who would both rather be anywhere else on Sunday. The final is next week. The draft party is already booked, and by Sunday evening we will know whether the same two managers are hosting it and wearing the rest of it as well."
+    },
     {
       "week": 15,
       "sortKey": 15.9,
