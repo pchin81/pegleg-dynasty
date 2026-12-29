@@ -1,9 +1,220 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-29",
   "recaps": [
     {
       "week": 16,
+      "sortKey": 16.9,
       "label": "Week 16",
+      "eyebrow": "Week 16 · Semi-finals",
+      "gamesTitle": "Every Game",
+      "published": "December 29, 2026",
+      "headline": "Nassar and Eddie Reach the Final, and the Consequence Splits in Two",
+      "lede": "The two highest scores of the week belonged to the two teams still standing. Eddie put up 151.86 to end Jesse's season and Nassar 150.96 to end Serge and Vlad's, so the Tamiki Cup final is the top seed against the three seed and the two best totals of the round. At the other end David lost a second straight week, 87.60 to Paul and Nick's 116.56, and takes the Toilet Bowl half of the Biggest Loser Consequence — while Paul and Nick keep the draft party for the worst record. The two halves end up on different desks. And in a fifth-place game nobody will remember, Andrew beat Will and Fish by 0.46, the closest margin of the entire season.",
+      "games": [
+        {
+          "winner": "7",
+          "winnerPts": 151.86,
+          "loser": "9",
+          "loserPts": 117.92,
+          "tag": "Semi-final · highest score of the week",
+          "stat": "Jaxon Smith-Njigba 27.2 · D'Andre Swift 22.0 · George Pickens 31.3 (Jesse)",
+          "blurb": "Eddie is in the final, and he got there with the best score of the week. Jaxon Smith-Njigba 27.2, D'Andre Swift 22.0, Sean Tucker 21.9 and Justin Herbert 19.92 — four starters past nineteen and nothing below 3.7. Jesse had the single biggest individual total of the round in George Pickens' 31.3 and Ashton Jeanty's 25.7 behind it, but Brock Purdy returned 2.64 at quarterback and George Kittle 4.7, and the two seed goes out. Jesse spent twenty-five dollars of next year's draft on this fortnight and leaves with a semi-final."
+        },
+        {
+          "winner": "12",
+          "winnerPts": 150.96,
+          "loser": "10",
+          "loserPts": 121.74,
+          "tag": "Semi-final · the top seed holds",
+          "stat": "Isaiah Likely 22.6 · Joe Burrow 21.48 · Pat Bryant 27.1 (Serge & Vlad)",
+          "blurb": "No single enormous score and no need for one. Isaiah Likely went 22.6, Joe Burrow 21.48, Dak Prescott 19.88, and eight of Nassar's nine starters cleared eleven — which is how a team averaging 156 a week actually works. Serge and Vlad's run of three straight weeks over 150 ends at 121.74: Pat Bryant's 27.1 was the only thing that fired, with Christian McCaffrey at 9.7, Caleb Williams 7.4 and Trey McBride 4.2. They were the six seed who knocked out the four and then the best team in the league for a month. Not this week."
+        },
+        {
+          "winner": "1",
+          "winnerPts": 116.56,
+          "loser": "2",
+          "loserPts": 87.6,
+          "tag": "The Biggest Loser is decided",
+          "stat": "Caleb Douglas 26.0 · Braelon Allen 20.0 · Saints D/ST 16.0 (David)",
+          "blurb": "Paul and Nick needed to win this and did, 116.56 to 87.60, on 26.0 from Caleb Douglas and 20.0 from Braelon Allen. David's afternoon never started: his best starter was the Saints defense on 16.0, nobody else cleared 11.3, and 87.60 means he lost in Week 15 and again in Week 16. That is the Will McKay Toilet Bowl, and David owns that half of the Biggest Loser Consequence. Paul and Nick still host the draft party for the worst record and the fewest points, so for once the two halves land on different desks."
+        },
+        {
+          "winner": "5",
+          "winnerPts": 116.7,
+          "loser": "11",
+          "loserPts": 116.24,
+          "tag": "Closest game of the season",
+          "stat": "Garrett Wilson 25.6 · Tetairoa McMillan 21.7 · Spencer Rattler 24.52 (Will & Fish)",
+          "blurb": "Forty-six hundredths of a point, in a game for fifth place that neither side will remember by February, and it is the tightest margin anyone has managed all year — closer than the 0.92 that sent Eddie to the semi-final and closer than the Week 8 game that had held the record since October. Garrett Wilson 25.6 and Tetairoa McMillan 21.7 for Andrew; Spencer Rattler 24.52 and Emeka Egbuka 22.9 for Will and Fish. Tommy DeVito's 1.96 at quarterback nearly cost Andrew the thing, and did not."
+        },
+        {
+          "winner": "3",
+          "winnerPts": 121.88,
+          "loser": "4",
+          "loserPts": 107.26,
+          "tag": "Ninth place",
+          "stat": "Tony Pollard 20.5 · Brock Bowers 19.0 · Khalil Shakir 23.3 (Peter)",
+          "blurb": "The defending champion finishes ninth. Rich put up 121.88 on a spread of contributions — Tony Pollard 20.5, Brock Bowers 19.0, Tyler Allgeier 15.5 — and ends a season that turned on sixteen points of scoring back in Week 14. Peter's 107.26 closes out the year that defined him: tenth in the league for points and eleventh in the table, with a 189.76 and a 145.66 in it somewhere."
+        },
+        {
+          "winner": "6",
+          "winnerPts": 114.48,
+          "loser": "8",
+          "loserPts": 72.1,
+          "tag": "Fifth place bracket",
+          "stat": "Josh Allen 26.14 · Jahmyr Gibbs 24.4 · Jacory Croskey-Merritt 21.2 (Freeman & Manan)",
+          "blurb": "Josh Allen 26.14 and Jahmyr Gibbs 24.4, which is the version of Doug's roster that was supposed to show up in the first round. Freeman and Manan end on 72.10, the lowest score of the week by eighteen points: Bijan Robinson 0.00, Tommy Tremble minus a tenth, Stefon Diggs 1.70. They made no trades all season, reached the playoffs anyway, and bow out with their worst afternoon of the year."
+        }
+      ],
+      "studs": [
+        {
+          "name": "George Pickens",
+          "pts": 31.3,
+          "team": "9",
+          "note": "K1 keeper, $17, in a loss"
+        },
+        {
+          "name": "Jaxon Smith-Njigba",
+          "pts": 27.2,
+          "team": "7",
+          "note": "K2 keeper, $16"
+        },
+        {
+          "name": "Pat Bryant",
+          "pts": 27.1,
+          "team": "10",
+          "note": "in a loss"
+        },
+        {
+          "name": "Josh Allen",
+          "pts": 26.14,
+          "team": "6",
+          "note": "$61"
+        },
+        {
+          "name": "Caleb Douglas",
+          "pts": 26.0,
+          "team": "1"
+        },
+        {
+          "name": "Ashton Jeanty",
+          "pts": 25.7,
+          "team": "9",
+          "note": "$39, in a loss"
+        }
+      ],
+      "duds": [
+        {
+          "name": "Tommy Tremble",
+          "pts": -0.1,
+          "team": "8"
+        },
+        {
+          "name": "Bijan Robinson",
+          "pts": 0.0,
+          "team": "8",
+          "note": "$60"
+        },
+        {
+          "name": "Parker Washington",
+          "pts": 1.4,
+          "team": "9",
+          "note": "in a semi-final"
+        },
+        {
+          "name": "Stefon Diggs",
+          "pts": 1.7,
+          "team": "8"
+        },
+        {
+          "name": "Gunnar Helm",
+          "pts": 1.7,
+          "team": "1"
+        },
+        {
+          "name": "Tommy DeVito",
+          "pts": 1.96,
+          "team": "5",
+          "note": "won by 0.46 anyway"
+        }
+      ],
+      "preview": {
+        "kicker": "Week 17 · the Tamiki Cup final",
+        "title": "One Game Left",
+        "intro": "The top seed against the three seed, for the Tamiki Cup and $900 of the prize pool. One of these two has never won this league; the other won it nine years ago and has the worst season in its recorded history on the same CV. There is no third-place consolation worth previewing here — Serge and Vlad play Jesse for it, and everyone else is finished.",
+        "rounds": [
+          {
+            "label": "Tamiki Cup · Final",
+            "when": "Week 17",
+            "matchups": [
+              {
+                "a": {
+                  "roster": "12",
+                  "seed": 1,
+                  "rec": "11-3",
+                  "pf": 156.28,
+                  "win": 75.9
+                },
+                "b": {
+                  "roster": "7",
+                  "seed": 3,
+                  "rec": "9-5",
+                  "pf": 131.02,
+                  "win": 24.1
+                },
+                "tag": "For the Tamiki Cup",
+                "blurb": "Across sixteen weeks Nassar has averaged 156.28 to Eddie's 131.02 and outscored him in twelve of them. He has gone over 150 nine times and under 110 not once all year; his floor of 114.16 is higher than Eddie's average. Against that: Eddie has scored 144 or more in three straight weeks, he put up the best total of the semi-final round, and he beat Nassar's score last Sunday by nine-tenths of a point. A final is one week, and one week is the only unit of time in which the gap between these two teams does not matter very much."
+              }
+            ]
+          }
+        ],
+        "titleOdds": {
+          "label": "Chance of winning the Tamiki Cup",
+          "when": "one game",
+          "tone": "good",
+          "rows": [
+            {
+              "roster": "12",
+              "pct": 75.9,
+              "sub": "#1 seed"
+            },
+            {
+              "roster": "7",
+              "pct": 24.1,
+              "sub": "#3 seed"
+            }
+          ]
+        },
+        "pick": {
+          "title": "What it would mean",
+          "body": [
+            "For Nassar, a first Pegleg championship. He has never won this league. He was the number one seed in 2024 and lost the bracket to a six seed; he finished ninth in 2022, eleventh in 2023 and seventh in 2025. This season he broke the all-time single-season scoring record by 151.26 points, led the league from start to finish, and has now won nine of his last ten. A loss on Sunday would make him the second top seed in three years to carry the best regular season in the league into the bracket and come away with nothing — and the first to do it holding the scoring record as well.",
+            "For Eddie, a second title, nine years after the first. He won the Pegleg in 2017, under the name the pre-Sleeper records list him by. The gap matters: the longest anyone has ever gone between titles in this league is eight years, Doug from 2016 to 2024, so a win on Sunday sets a new mark for the longest wait. It would also make him the sixth manager to win this league more than once, joining five others — and only Paul has managed three.",
+            "And there is the other end of his record. The worst regular season in Pegleg history is Eddie's: 3-11 with 1,431.34 points in 2022, which is still the fewest wins and close to the fewest points anyone has managed over a full year. He was the runner-up in the regular season in 2023 and again in 2025 and converted neither. Winning on Sunday would put the same manager's name on the worst season the league has recorded and on the trophy, four years apart."
+          ]
+        },
+        "methodTitle": "How the odds were worked out",
+        "method": [
+          "Each team's score is drawn from its own sixteen weekly scores this season, with replacement.",
+          "With one game left there is no bracket to model, so the honest answer is the exhaustive one: every one of the 256 pairings of their actual weeks, played off against each other. That gives 75.8% to 24.2%, and the 200,000-run simulation agrees to within a tenth.",
+          "Neither number knows about injuries, byes or who is actually starting. It is sixteen weeks of scoring, dealt out again."
+        ]
+      },
+      "notes": [
+        "Eddie's 151.86 and Nassar's 150.96 were the two highest scores of the week. The two teams still standing were also the two that scored the most.",
+        "David lost in Week 15 and again in Week 16, so he owns the Toilet Bowl half of the Biggest Loser Consequence. Paul and Nick keep the draft-party half for the worst regular-season record and the fewest points — the two halves go to different teams.",
+        "Paul and Nick were a 52.9% favourite to be the Biggest Loser going into Sunday and escaped it by 28.96 points.",
+        "Andrew beat Will and Fish by 0.46 in the fifth-place game, the closest margin of the season — under the 0.92 that twice decided a game this year.",
+        "Serge and Vlad's run of three consecutive weeks over 150 ended at 121.74. They went out as the six seed having beaten the four.",
+        "Nassar has never won the Pegleg. Eddie won it in 2017; a second would be the longest gap between titles in league history, past the eight years Doug waited between 2016 and 2024.",
+        "The worst regular season on record belongs to Eddie: 3-11 and 1,431.34 points in 2022. He is one win from the trophy."
+      ],
+      "closing": "So it comes down to the team that has been the best in the league since September against the team that has been the hottest since the bracket started. Nassar has the record, the seed, the average and three-quarters of the simulation; Eddie has one week, a roster that has scored 144 or better three times running, and the small matter of having outscored the record-holder last Sunday. One of them wins their first. The other wins his second, nine years on, with the worst season in league history still sitting on his record. Sunday."
+    },
+    {
+      "week": 16,
+      "sortKey": 16.1,
+      "label": "Week 16 · Preview",
       "eyebrow": "Week 16 · Semi-finals",
       "published": "December 24, 2026",
       "headline": "Three Games Left That Matter, and One of Them Decides Who Owns the Whole Consequence",
